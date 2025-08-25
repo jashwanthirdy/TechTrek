@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:id="@+id/main"
+    >
+
+    <!-- Progress Bar -->
+
+    <!-- Title and Subtitle -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+
+        android:progress="50"
+    />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Career Discovery"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Help us guide your future better"
+        android:textSize="14sp"
+
+        android:layout_marginTop="4dp" />
+
+    <!-- 1. Basic Profile Section -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1. Basic Profile"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="24dp" />
+
+    <!-- Current Academic Level -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Current Academic Level"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp" />
+
+    <RadioGroup
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/rb_10th_completed"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="10th completed"
+            android:checked="true" />
+
+        <RadioButton
+            android:id="@+id/rb_10th_appearing"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="10th appearing" />
+    </RadioGroup>
+
+    <!-- Board -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Board"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp" />
+
+
+    <!-- Preferred Language -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Preferred Language"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp" />
+
+    <RadioGroup
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/rb_english"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="English" />
+
+        <RadioButton
+            android:id="@+id/rb_telugu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Telugu" />
+
+        <RadioButton
+            android:id="@+id/rb_hindi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hindi" />
+
+        <RadioButton
+            android:id="@+id/rb_other"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Other" />
+    </RadioGroup>
+
+    <!-- 2. Subject Preferences Section -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="2. Subject Preferences"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="24dp" />
+
+    <!-- Subjects You Enjoy -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Subjects You Enjoy"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp" />
+
+    <CheckBox
+        android:id="@+id/cb_mathematics"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mathematics" />
+
+    <CheckBox
+        android:id="@+id/cb_biology"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Biology" />
+
+    <CheckBox
+        android:id="@+id/cb_social_studies"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Social Studies" />
+
+    <CheckBox
+        android:id="@+id/cb_physics"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Physics" />
+
+
+
+
+
+    <!-- Difficult Subjects -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Difficult Subjects"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp" />
+
+    <EditText
+        android:id="@+id/et_difficult_subjects"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Write your answer here..."
+        android:layout_marginTop="8dp" />
+
+    <!-- Work Preference -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Work Preference"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp" />
+
+    <CheckBox
+        android:id="@+id/cb_problem_solving"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Problem Solving" />
+
+    <CheckBox
+        android:id="@+id/cb_working_with_people"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Working with People" />
+
+    <CheckBox
+        android:id="@+id/cb_hands_on_work"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hands-on Work" />
+
+    <CheckBox
+        android:id="@+id/cb_creative_activities"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Creative Activities" />
+
+    <!-- Next Button -->
+    <Button
+        android:id="@+id/btn_next"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Next >"
+
+        android:textColor="@color/white"
+        android:layout_marginTop="24dp" />
+
+</LinearLayout>
