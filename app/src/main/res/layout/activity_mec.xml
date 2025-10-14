@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     xmlns:tools="http://schemas.android.com/tools"
-    android:background="@android:color/white"
+    android:background="#FFFFFF"
     tools:context=".MecActivity"
     android:id="@+id/main">
 
@@ -39,7 +38,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="HEC Stream Guide"
+                android:text=" MEC Stream Guide"
                 android:textColor="#000000"
                 android:textSize="24sp"
                 android:textStyle="bold" />
@@ -49,14 +48,11 @@
                 android:layout_height="0dp"
                 android:layout_weight="1" />
 
-            <ImageView
-                android:layout_width="24dp"
-                android:layout_height="24dp"
-                android:src="@drawable/share1"
-                android:backgroundTint="#000000" />
-        </LinearLayout>
 
-        <!-- What is HEC -->
+        </LinearLayout>
+        <!--  end of Blue Gradient Header -->
+
+        <!-- What is MEC (Maths, Economics, Commerce) -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -69,19 +65,20 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="What is HEC?"
+                android:text="What is MEC (Maths, Economics, Commerce)?"
                 android:textColor="#000000"
-                android:textSize="20sp"
+                android:textSize="18sp"
                 android:textStyle="bold"
                 android:layout_marginBottom="8dp" />
 
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="HEC stands for History, Economics, and Civics a popular stream in the Humanities track. It’s ideal for students interested in social sciences, governance, public policy, law, journalism, teaching, or civil services.\n\nThis stream builds foundational knowledge in past events and their impact (History), economic systems and policy (Economics), and democratic structures and citizen rights (Civics)."
+                android:text="MEC is a popular intermediate/stream choice focusing on Mathematics, Economics, and Commerce. It prepares students for careers in business, finance, law, economics, and government services. Students gain knowledge in quantitative skills, economic principles, and commerce fundamentals, building a strong base for higher studies and professional courses."
                 android:textColor="#333333"
                 android:textSize="16sp" />
         </LinearLayout>
+        <!--  end of What is MEC -->
 
         <!-- Academic Focus Title -->
         <TextView
@@ -94,7 +91,7 @@
             android:drawablePadding="8dp"
             android:layout_marginBottom="8dp" />
 
-        <!-- History -->
+        <!-- Mathematics -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -107,7 +104,7 @@
             <ImageView
                 android:layout_width="24dp"
                 android:layout_height="24dp"
-                android:src="@drawable/ic_history"
+                android:src="@drawable/ic_math"
                 android:layout_marginEnd="12dp" />
 
             <LinearLayout
@@ -119,14 +116,15 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="History"
+                    android:text="Mathematics"
+                    android:textSize="16sp"
                     android:textStyle="bold"
-                    android:textSize="18sp" />
+                    android:textColor="#111827"  />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Ancient, medieval &amp; modern world; Indian history &amp; cultural heritage"
+                    android:text="Algebra, Statistics, Business Maths"
                     android:textSize="14sp"
                     android:textColor="#555555" />
             </LinearLayout>
@@ -158,19 +156,20 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Economics"
+                    android:textSize="16sp"
                     android:textStyle="bold"
-                    android:textSize="18sp" />
+                    android:textColor="#111827"/>
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Micro &amp; macroeconomics, Indian economy, policy analysis"
+                    android:text="Microeconomics, Macroeconomics, Development Economics"
                     android:textSize="14sp"
                     android:textColor="#555555" />
             </LinearLayout>
         </LinearLayout>
 
-        <!-- Civics -->
+        <!-- Commerce -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -183,7 +182,7 @@
             <ImageView
                 android:layout_width="24dp"
                 android:layout_height="24dp"
-                android:src="@drawable/ic_civics"
+                android:src="@drawable/ic_commerce"
                 android:layout_marginEnd="12dp" />
 
             <LinearLayout
@@ -195,30 +194,34 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Civics"
+                    android:text="Commerce"
+                    android:textSize="16sp"
                     android:textStyle="bold"
-                    android:textSize="18sp" />
+                    android:textColor="#111827"/>
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Constitution, governance structures, rights &amp; civic engagement"
+                    android:text="Accountancy, Business Studies, Finance"
                     android:textSize="14sp"
                     android:textColor="#555555" />
             </LinearLayout>
         </LinearLayout>
 
 
+
+
         <!-- Entrance Exams Section -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text=" Entrance Exams"
+            android:text="📄 Key Entrance Exams for MEC"
             android:textColor="#000000"
             android:textSize="20sp"
             android:textStyle="bold"
             android:layout_marginBottom="12dp" />
 
+        <!-- Horizontal Cards -->
         <HorizontalScrollView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -229,528 +232,343 @@
                 android:layout_height="wrap_content"
                 android:orientation="horizontal">
 
-                <!-- Civil Services Card -->
-                <com.google.android.material.card.MaterialCardView
+                <!-- Card 1: Commerce amp; Business -->
+                <LinearLayout
                     android:layout_width="250dp"
                     android:layout_height="wrap_content"
-                    android:layout_marginEnd="12dp"
-                    app:cardBackgroundColor="#E1ECF7"
-                    app:cardElevation="4dp"
-                    app:cardCornerRadius="12dp"
-                    app:strokeColor="#E0E0E0"
-                    app:strokeWidth="1dp">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical"
-                        android:padding="16dp">
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="Civil Services"
-                            android:textStyle="bold"
-                            android:textSize="16sp"
-                            android:layout_marginBottom="12dp" />
-
-                        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6dp">
-                            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/tick1" android:layout_marginEnd="8dp" />
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="UPSC IAS" android:textSize="14sp" />
-                        </LinearLayout>
-
-                        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6dp">
-                            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/tick1" android:layout_marginEnd="8dp" />
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="State PSC" android:textSize="14sp" />
-                        </LinearLayout>
-
-                        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
-                            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/tick1" android:layout_marginEnd="8dp" />
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SSC CGL" android:textSize="14sp" />
-                        </LinearLayout>
-                    </LinearLayout>
-                </com.google.android.material.card.MaterialCardView>
-
-                <!-- Law Card -->
-                <com.google.android.material.card.MaterialCardView
-                    android:layout_width="250dp"
-                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp"
                     android:layout_marginEnd="12dp"
                     android:background="#E1ECF7"
-                    android:elevation="4dp"
-                    app:cardCornerRadius="12dp"
-                    app:cardElevation="4dp"
-                    app:strokeColor="#E0E0E0"
-                    app:strokeWidth="1dp">
+                    android:elevation="4dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Commerce amp; Business"
+                        android:textStyle="bold"
+                        android:textSize="16sp"
+                        android:layout_marginBottom="12dp" />
 
                     <LinearLayout
-                        android:layout_width="match_parent"
+                        android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical"
-                        android:padding="16dp">
-
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="6dp">
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@drawable/tick1"
+                            android:layout_marginEnd="8dp" />
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Law"
-                            android:textStyle="bold"
-                            android:textSize="16sp"
-                            android:layout_marginBottom="12dp" />
-
-                        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6dp">
-                            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/tick1" android:layout_marginEnd="8dp" />
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CLAT" android:textSize="14sp" />
-                        </LinearLayout>
-
-                        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6dp">
-                            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/tick1" android:layout_marginEnd="8dp" />
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="LSAT India" android:textSize="14sp" />
-                        </LinearLayout>
-
-                        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
-                            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/tick1" android:layout_marginEnd="8dp" />
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="LAWCET" android:textSize="14sp" />
-                        </LinearLayout>
+                            android:text="CUET, SET"
+                            android:textSize="14sp" />
                     </LinearLayout>
-                </com.google.android.material.card.MaterialCardView>
 
-                <!-- Commerce &amp; Finance Card -->
-                <com.google.android.material.card.MaterialCardView
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@drawable/tick1"
+                            android:layout_marginEnd="8dp" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="IPMAT, NMIMS NPAT"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Card 2: Professional Courses -->
+                <LinearLayout
                     android:layout_width="250dp"
                     android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp"
                     android:layout_marginEnd="12dp"
-                    android:background="#E1ECF7"
-                    android:elevation="4dp"
-                    app:cardCornerRadius="12dp"
-                    app:cardElevation="4dp"
-                    app:strokeColor="#E0E0E0"
-                    app:strokeWidth="1dp">
+                    android:background="#E1F7EC"
+                    android:elevation="4dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Professional Courses"
+                        android:textStyle="bold"
+                        android:textSize="16sp"
+                        android:layout_marginBottom="12dp" />
 
                     <LinearLayout
-                        android:layout_width="match_parent"
+                        android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical"
-                        android:padding="16dp">
-
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="6dp">
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@drawable/tick1"
+                            android:layout_marginEnd="8dp" />
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Commerce &amp; Finance"
-                            android:textStyle="bold"
-                            android:textSize="16sp"
-                            android:layout_marginBottom="12dp" />
-
-                        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6dp">
-                            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/tick1" android:layout_marginEnd="8dp" />
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CA Foundation" android:textSize="14sp" />
-                        </LinearLayout>
-
-                        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6dp">
-                            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/tick1" android:layout_marginEnd="8dp" />
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CSEET" android:textSize="14sp" />
-                        </LinearLayout>
-
-                        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
-                            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/tick1" android:layout_marginEnd="8dp" />
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CMA Foundation, CUET" android:textSize="14sp" />
-                        </LinearLayout>
+                            android:text="CA Foundation, CS Foundation"
+                            android:textSize="14sp" />
                     </LinearLayout>
-                </com.google.android.material.card.MaterialCardView>
 
-                <!-- Management Card -->
-                <com.google.android.material.card.MaterialCardView
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@drawable/tick1"
+                            android:layout_marginEnd="8dp" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="CMA Foundation"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Card 3: Other Exams -->
+                <LinearLayout
                     android:layout_width="250dp"
-                    android:layout_height="wrap_content"
-                    android:layout_marginEnd="12dp"
-                    android:background="#E1ECF7"
-                    android:elevation="4dp"
-                    app:cardCornerRadius="12dp"
-                    app:cardElevation="4dp"
-                    app:strokeColor="#E0E0E0"
-                    app:strokeWidth="1dp">
+                    android:layout_height="140dp"
+                    android:orientation="vertical"
+                    android:padding="16dp"
+                    android:background="#FDF1E7"
+                    android:elevation="4dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Other Exams"
+                        android:textStyle="bold"
+                        android:textSize="16sp"
+                        android:layout_marginBottom="12dp" />
 
                     <LinearLayout
-                        android:layout_width="match_parent"
+                        android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical"
-                        android:padding="16dp">
-
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="6dp">
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@drawable/tick1"
+                            android:layout_marginEnd="8dp" />
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Management"
-                            android:textStyle="bold"
-                            android:textSize="16sp"
-                            android:layout_marginBottom="12dp" />
-
-                        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6dp">
-                            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/tick1" android:layout_marginEnd="8dp" />
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="IPMAT" android:textSize="14sp" />
-                        </LinearLayout>
-
-                        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6dp">
-                            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/tick1" android:layout_marginEnd="8dp" />
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DU JAT (CUET)" android:textSize="14sp" />
-                        </LinearLayout>
-
-                        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
-                            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/tick1" android:layout_marginEnd="8dp" />
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="NPAT, SET BBA" android:textSize="14sp" />
-                        </LinearLayout>
+                            android:text="CLAT, Banking Exams"
+                            android:textSize="14sp" />
                     </LinearLayout>
-                </com.google.android.material.card.MaterialCardView>
-
-                <!-- Hotel Management Card -->
-                <com.google.android.material.card.MaterialCardView
-                    android:layout_width="250dp"
-                    android:layout_height="wrap_content"
-                    android:layout_marginEnd="12dp"
-                    android:background="#E1ECF7"
-                    android:elevation="4dp"
-                    app:cardCornerRadius="12dp"
-                    app:cardElevation="4dp"
-                    app:strokeColor="#E0E0E0"
-                    app:strokeWidth="1dp">
 
                     <LinearLayout
-                        android:layout_width="match_parent"
+                        android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical"
-                        android:padding="16dp">
-
+                        android:orientation="horizontal">
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@drawable/tick1"
+                            android:layout_marginEnd="8dp" />
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Hotel Management"
-                            android:textStyle="bold"
-                            android:textSize="16sp"
-                            android:layout_marginBottom="12dp" />
-
-                        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6dp">
-                            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/tick1" android:layout_marginEnd="8dp" />
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="NCHMCT JEE" android:textSize="14sp" />
-                        </LinearLayout>
-
-                        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6dp">
-                            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/tick1" android:layout_marginEnd="8dp" />
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="IIHM eCHAT" android:textSize="14sp" />
-                        </LinearLayout>
-
-                        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
-                            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/tick1" android:layout_marginEnd="8dp" />
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="AIMA UGAT" android:textSize="14sp" />
-                        </LinearLayout>
+                            android:text="NDA"
+                            android:textSize="14sp" />
                     </LinearLayout>
-                </com.google.android.material.card.MaterialCardView>
-
-                <!-- Mass Communication &amp; Arts Card -->
-                <com.google.android.material.card.MaterialCardView
-                    android:layout_width="250dp"
-                    android:layout_height="wrap_content"
-                    android:layout_marginEnd="12dp"
-                    android:background="#E1ECF7"
-                    android:elevation="4dp"
-                    app:cardCornerRadius="12dp"
-                    app:cardElevation="4dp"
-                    app:strokeColor="#E0E0E0"
-                    app:strokeWidth="1dp">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical"
-                        android:padding="16dp">
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="Mass Comm &amp; Arts"
-                            android:textStyle="bold"
-                            android:textSize="16sp"
-                            android:layout_marginBottom="12dp" />
-
-                        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6dp">
-                            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/tick1" android:layout_marginEnd="8dp" />
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CUET" android:textSize="14sp" />
-                        </LinearLayout>
-
-                        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6dp">
-                            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/tick1" android:layout_marginEnd="8dp" />
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="IIMC Exam" android:textSize="14sp" />
-                        </LinearLayout>
-
-                        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
-                            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/tick1" android:layout_marginEnd="8dp" />
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SET Media" android:textSize="14sp" />
-                        </LinearLayout>
-                    </LinearLayout>
-                </com.google.android.material.card.MaterialCardView>
-
+                </LinearLayout>
             </LinearLayout>
         </HorizontalScrollView>
-        <!-- End of the Entrance exams-->
 
-        <!-- Main Card: HEC Options -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="16dp" />
+
+        <!-- Main Card: Higher Education for MEC -->
         <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="16dp"
-            app:cardElevation="6dp"
-            app:cardCornerRadius="16dp"
-            app:cardBackgroundColor="#FFFFFF"
-            app:strokeColor="#E0E0E0"
-            app:strokeWidth="1dp">
+            android:layout_marginBottom="16dp">
 
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:padding="16dp">
+                android:padding="16dp"
+                android:background="#FFFFFF">
 
                 <!-- Main Heading -->
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="HEC Options"
+                    android:text="Higher Education Options for MEC"
                     android:textSize="22sp"
                     android:textStyle="bold"
                     android:textColor="#000000"
                     android:layout_gravity="left"
                     android:paddingBottom="12dp" />
 
-                <!-- 1. MBBS -->
+                <!-- Sub-cards List -->
+
+                <!-- 1. B.Com -->
                 <com.google.android.material.card.MaterialCardView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginBottom="10dp"
-                    app:cardElevation="4dp"
-                    app:cardCornerRadius="12dp"
-                    app:cardBackgroundColor="#FFFFFF"
-                    app:rippleColor="#1F000000">
+                    android:layout_marginBottom="10dp">
 
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:orientation="horizontal"
                         android:padding="12dp"
-                        android:gravity="center_vertical">
+                        android:gravity="center_vertical"
+                        android:background="#FFFFFF">
 
                         <ImageView
                             android:layout_width="24dp"
                             android:layout_height="24dp"
                             android:src="@drawable/cap"
-                            android:contentDescription="MBBS Icon"
+                            android:contentDescription="B.Com Icon"
                             android:layout_marginEnd="12dp" />
 
                         <TextView
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
-                            android:text="B.A. (Bachelor of Arts)"
+                            android:text="B.Com (Accounting, Finance, Banking amp; Insurance)"
                             android:textSize="16sp"
                             android:textColor="#000000" />
                     </LinearLayout>
                 </com.google.android.material.card.MaterialCardView>
 
-                <!-- 2. BDS -->
+                <!-- 2. BBA -->
                 <com.google.android.material.card.MaterialCardView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginBottom="10dp"
-                    app:cardElevation="4dp"
-                    app:cardCornerRadius="12dp"
-                    app:cardBackgroundColor="#FFFFFF"
-                    app:rippleColor="#1F000000">
+                    android:layout_marginBottom="10dp">
 
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:orientation="horizontal"
                         android:padding="12dp"
-                        android:gravity="center_vertical">
+                        android:gravity="center_vertical"
+                        android:background="#FFFFFF">
 
                         <ImageView
                             android:layout_width="24dp"
                             android:layout_height="24dp"
                             android:src="@drawable/cap"
-                            android:contentDescription="BDS Icon"
+                            android:contentDescription="BBA Icon"
                             android:layout_marginEnd="12dp" />
 
                         <TextView
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
-                            android:text="B.Com (Bachelor of Commerce)"
+                            android:text="BBA (Business Administration – Management amp; Entrepreneurship)"
                             android:textSize="16sp"
                             android:textColor="#000000" />
                     </LinearLayout>
                 </com.google.android.material.card.MaterialCardView>
 
-                <!-- 3. BAMS -->
+                <!-- 3. BA Economics -->
                 <com.google.android.material.card.MaterialCardView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginBottom="10dp"
-                    app:cardElevation="4dp"
-                    app:cardCornerRadius="12dp"
-                    app:cardBackgroundColor="#FFFFFF"
-                    app:rippleColor="#1F000000">
+                    android:layout_marginBottom="10dp">
 
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:orientation="horizontal"
                         android:padding="12dp"
-                        android:gravity="center_vertical">
+                        android:gravity="center_vertical"
+                        android:background="#FFFFFF">
 
                         <ImageView
                             android:layout_width="24dp"
                             android:layout_height="24dp"
                             android:src="@drawable/cap"
-                            android:contentDescription="BAMS Icon"
+                            android:contentDescription="BA Economics Icon"
                             android:layout_marginEnd="12dp" />
 
                         <TextView
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
-                            android:text="LLB (Bachelor of Law)"
+                            android:text="B.A. Economics (Micro, Macro, Development Economics)"
                             android:textSize="16sp"
                             android:textColor="#000000" />
                     </LinearLayout>
                 </com.google.android.material.card.MaterialCardView>
 
-                <!-- 4. BHMS -->
+                <!-- 4. Professional Programs -->
                 <com.google.android.material.card.MaterialCardView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginBottom="10dp"
-                    app:cardElevation="4dp"
-                    app:cardCornerRadius="12dp"
-                    app:cardBackgroundColor="#FFFFFF"
-                    app:rippleColor="#1F000000">
+                    android:layout_marginBottom="10dp">
 
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:orientation="horizontal"
                         android:padding="12dp"
-                        android:gravity="center_vertical">
+                        android:gravity="center_vertical"
+                        android:background="#FFFFFF">
 
                         <ImageView
                             android:layout_width="24dp"
                             android:layout_height="24dp"
                             android:src="@drawable/cap"
-                            android:contentDescription="BHMS Icon"
+                            android:contentDescription="Professional Courses Icon"
                             android:layout_marginEnd="12dp" />
 
                         <TextView
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
-                            android:text="BBA (Bachelor of Business Administration)"
+                            android:text="CA, CS, CMA (Professional Certifications in Accounting amp; Law)"
                             android:textSize="16sp"
                             android:textColor="#000000" />
                     </LinearLayout>
                 </com.google.android.material.card.MaterialCardView>
 
-                <!-- 5. B.Sc Nursing -->
+                <!-- 5. Other Popular Options -->
                 <com.google.android.material.card.MaterialCardView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginBottom="10dp"
-                    app:cardElevation="4dp"
-                    app:cardCornerRadius="12dp"
-                    app:cardBackgroundColor="#FFFFFF"
-                    app:rippleColor="#1F000000">
+                    android:layout_marginBottom="10dp">
 
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:orientation="horizontal"
                         android:padding="12dp"
-                        android:gravity="center_vertical">
+                        android:gravity="center_vertical"
+                        android:background="#FFFFFF">
 
                         <ImageView
                             android:layout_width="24dp"
                             android:layout_height="24dp"
                             android:src="@drawable/cap"
-                            android:contentDescription="Nursing Icon"
+                            android:contentDescription="Other Courses Icon"
                             android:layout_marginEnd="12dp" />
 
                         <TextView
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
-                            android:text="B.S.W. (Bachelor of Social Work)"
-                            android:textSize="16sp"
-                            android:textColor="#000000" />
-                    </LinearLayout>
-                </com.google.android.material.card.MaterialCardView>
-
-                <!-- 6. BPT -->
-                <com.google.android.material.card.MaterialCardView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginBottom="10dp"
-                    app:cardElevation="4dp"
-                    app:cardCornerRadius="12dp"
-                    app:cardBackgroundColor="#FFFFFF"
-                    app:rippleColor="#1F000000">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="horizontal"
-                        android:padding="12dp"
-                        android:gravity="center_vertical">
-
-                        <ImageView
-                            android:layout_width="24dp"
-                            android:layout_height="24dp"
-                            android:src="@drawable/cap"
-                            android:contentDescription="BPT Icon"
-                            android:layout_marginEnd="12dp" />
-
-                        <TextView
-                            android:layout_width="0dp"
-                            android:layout_height="wrap_content"
-                            android:layout_weight="1"
-                            android:text="B.J.M.C. (Bachelor of Journalism &amp; Mass Communication)"
-                            android:textSize="16sp"
-                            android:textColor="#000000" />
-                    </LinearLayout>
-                </com.google.android.material.card.MaterialCardView>
-
-                <!-- 7. B.Sc Psychology -->
-                <com.google.android.material.card.MaterialCardView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginBottom="10dp"
-                    app:cardElevation="4dp"
-                    app:cardCornerRadius="12dp"
-                    app:cardBackgroundColor="#FFFFFF"
-                    app:rippleColor="#1F000000">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="horizontal"
-                        android:padding="12dp"
-                        android:gravity="center_vertical">
-
-                        <ImageView
-                            android:layout_width="24dp"
-                            android:layout_height="24dp"
-                            android:src="@drawable/cap"
-                            android:contentDescription="Psychology Icon"
-                            android:layout_marginEnd="12dp" />
-
-                        <TextView
-                            android:layout_width="0dp"
-                            android:layout_height="wrap_content"
-                            android:layout_weight="1"
-                            android:text="B.Ed. Integrated (Education)"
+                            android:text="Hotel Management, Law (CLAT), Integrated MBA"
                             android:textSize="16sp"
                             android:textColor="#000000" />
                     </LinearLayout>
@@ -758,476 +576,470 @@
 
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
-        <!-- End of higher education -->
 
-        <!-- Career Opportunities Section -->
+
+
+        <!-- MEC Stream Guide Heading -->
+        <TextView
+            android:id="@+id/mec_heading"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Career Roles"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#111827"
+            android:paddingTop="20dp"
+            android:paddingBottom="12dp" />
+
+        <!-- Horizontal Scroll of MEC Career Cards -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <!-- 1. Chartered Accountant -->
+                <LinearLayout
+                    android:layout_width="260dp"
+                    android:layout_height="133dp"
+                    android:orientation="vertical"
+                    android:background="#E1ECF7"
+                    android:padding="16dp"
+                    android:layout_marginEnd="12dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/ic_placeholder"
+                            android:contentDescription="CA Icon"
+                            android:layout_marginEnd="12dp" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Chartered Accountant (CA)"
+                                android:textStyle="bold"
+                                android:textSize="16sp"
+                                android:textColor="#000000" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="₹6–20 LPA"
+                                android:textSize="14sp"
+                                android:textColor="#000000"
+                                android:paddingTop="4dp" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="• Auditing, Taxation, Corporate Finance"
+                                android:textSize="14sp"
+                                android:textColor="#555555"
+                                android:paddingTop="2dp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- 2. Economist -->
+                <LinearLayout
+                    android:layout_width="260dp"
+                    android:layout_height="133dp"
+                    android:orientation="vertical"
+                    android:background="#E1ECF7"
+                    android:padding="16dp"
+                    android:layout_marginEnd="12dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/ic_placeholder"
+                            android:contentDescription="Economist Icon"
+                            android:layout_marginEnd="12dp" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Economist"
+                                android:textStyle="bold"
+                                android:textSize="16sp"
+                                android:textColor="#000000" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="₹5–18 LPA"
+                                android:textSize="14sp"
+                                android:textColor="#000000"
+                                android:paddingTop="4dp" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="• Policy making, Research, Finance"
+                                android:textSize="14sp"
+                                android:textColor="#555555"
+                                android:paddingTop="2dp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- 3. Business Analyst -->
+                <LinearLayout
+                    android:layout_width="260dp"
+                    android:layout_height="133dp"
+                    android:orientation="vertical"
+                    android:background="#E1ECF7"
+                    android:padding="16dp"
+                    android:layout_marginEnd="12dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/ic_placeholder"
+                            android:contentDescription="Business Analyst Icon"
+                            android:layout_marginEnd="12dp" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Business Analyst"
+                                android:textStyle="bold"
+                                android:textSize="16sp"
+                                android:textColor="#000000" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="₹4–12 LPA"
+                                android:textSize="14sp"
+                                android:textColor="#000000"
+                                android:paddingTop="4dp" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="• IT, Banking, Consulting firms"
+                                android:textSize="14sp"
+                                android:textColor="#555555"
+                                android:paddingTop="2dp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- 4. Banker -->
+                <LinearLayout
+                    android:layout_width="260dp"
+                    android:layout_height="133dp"
+                    android:orientation="vertical"
+                    android:background="#E1ECF7"
+                    android:padding="16dp"
+                    android:layout_marginEnd="12dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/ic_placeholder"
+                            android:contentDescription="Banker Icon"
+                            android:layout_marginEnd="12dp" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Banker"
+                                android:textStyle="bold"
+                                android:textSize="16sp"
+                                android:textColor="#000000" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="₹3–10 LPA"
+                                android:textSize="14sp"
+                                android:textColor="#000000"
+                                android:paddingTop="4dp" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="• Banking amp; Financial Services"
+                                android:textSize="14sp"
+                                android:textColor="#555555"
+                                android:paddingTop="2dp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- 5. Civil Services Aspirant -->
+                <LinearLayout
+                    android:layout_width="260dp"
+                    android:layout_height="133dp"
+                    android:orientation="vertical"
+                    android:background="#E1ECF7"
+                    android:padding="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/ic_placeholder"
+                            android:contentDescription="Civil Services Icon"
+                            android:layout_marginEnd="12dp" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Civil Services Aspirant"
+                                android:textStyle="bold"
+                                android:textSize="16sp"
+                                android:textColor="#000000" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="₹5–15 LPA"
+                                android:textSize="14sp"
+                                android:textColor="#000000"
+                                android:paddingTop="4dp" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="• Administrative govt. roles (IAS, IFS)"
+                                android:textSize="14sp"
+                                android:textColor="#555555"
+                                android:paddingTop="2dp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <!-- Spacer -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="16dp" />
+
+        <!-- Why Choose MEC? -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
-            android:background="#FFFFFF"
-            android:padding="16dp">
+            android:background="#F1F5FF"
+            android:paddingTop="20dp"
+            android:padding="16dp"
+            android:elevation="2dp">
 
-            <!-- Heading -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Career Opportunities"
+                android:text="Why Choose MEC?"
+                android:textColor="#000000"
                 android:textSize="20sp"
                 android:textStyle="bold"
-                android:textColor="#000000"
-                android:layout_marginBottom="16dp" />
+                android:layout_marginBottom="12dp" />
 
-            <!-- Horizontal Scroll Section -->
-            <HorizontalScrollView
+            <!-- Bullet Points -->
+            <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:scrollbars="none">
+                android:orientation="vertical"
+                android:layout_marginTop="4dp">
 
                 <LinearLayout
-                    android:layout_width="wrap_content"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="8dp">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:src="@drawable/tick1"
+                        android:backgroundTint="#3B82F6"
+                        android:layout_marginEnd="8dp" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Strong base in Mathematics, Economics amp; Commerce"
+                        android:textColor="#333333"
+                        android:textSize="16sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="8dp">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:src="@drawable/tick1"
+                        android:backgroundTint="#3B82F6"
+                        android:layout_marginEnd="8dp" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Opens pathways in Business, Finance, and Management"
+                        android:textColor="#333333"
+                        android:textSize="16sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="8dp">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:src="@drawable/tick1"
+                        android:backgroundTint="#3B82F6"
+                        android:layout_marginEnd="8dp" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Ideal for CA, CS, CMA, MBA, and Economics"
+                        android:textColor="#333333"
+                        android:textSize="16sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="8dp">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:src="@drawable/tick1"
+                        android:backgroundTint="#3B82F6"
+                        android:layout_marginEnd="8dp" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Enhances analytical, logical amp; decision-making skills"
+                        android:textColor="#333333"
+                        android:textSize="16sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="horizontal">
 
-                    <!-- Repeatable Career Card Format -->
-                    <!-- Civil Servant -->
-                    <LinearLayout
-                        android:layout_width="250dp"
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:src="@drawable/tick1"
+                        android:backgroundTint="#3B82F6"
+                        android:layout_marginEnd="8dp" />
+
+                    <TextView
+                        android:layout_width="0dp"
                         android:layout_height="wrap_content"
-                        android:layout_marginEnd="12dp"
-                        android:layout_marginBottom="10dp"
-                        android:background="@drawable/card_background"
-                        android:elevation="4dp"
-                        android:orientation="vertical"
-                        android:padding="12dp">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal"
-                            android:gravity="center_vertical">
-
-                            <ImageView
-                                android:layout_width="24dp"
-                                android:layout_height="24dp"
-                                android:src="@drawable/ic_placeholder"
-                                android:layout_marginEnd="12dp"
-                                android:contentDescription="Civil Servant Icon" />
-
-                            <LinearLayout
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:layout_weight="1"
-                                android:orientation="vertical">
-
-                                <TextView
-                                    android:layout_width="wrap_content"
-                                    android:layout_height="wrap_content"
-                                    android:text="Civil Servant"
-                                    android:textStyle="bold"
-                                    android:textSize="16sp"
-                                    android:textColor="#000000" />
-
-                                <TextView
-                                    android:layout_width="wrap_content"
-                                    android:layout_height="wrap_content"
-                                    android:text="Publ'HEC,degrees, internships in public administration"
-                                    android:textSize="14sp"
-                                    android:textColor="#555555" />
-                            </LinearLayout>
-                        </LinearLayout>
-                    </LinearLayout>
-
-                    <!-- Teacher / Lecturer -->
-                    <LinearLayout
-                        android:layout_width="250dp"
-                        android:layout_height="wrap_content"
-                        android:layout_marginEnd="12dp"
-                        android:layout_marginBottom="10dp"
-                        android:background="@drawable/card_background"
-                        android:elevation="4dp"
-                        android:orientation="vertical"
-                        android:padding="12dp">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal"
-                            android:gravity="center_vertical">
-
-                            <ImageView
-                                android:layout_width="24dp"
-                                android:layout_height="24dp"
-                                android:src="@drawable/ic_placeholder"
-                                android:layout_marginEnd="12dp"
-                                android:contentDescription="Teacher Icon" />
-
-                            <LinearLayout
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:layout_weight="1"
-                                android:orientation="vertical">
-
-                                <TextView
-                                    android:layout_width="wrap_content"
-                                    android:layout_height="wrap_content"
-                                    android:text="Teacher / Lecturer"
-                                    android:textStyle="bold"
-                                    android:textSize="16sp"
-                                    android:textColor="#000000" />
-
-                                <TextView
-                                    android:layout_width="wrap_content"
-                                    android:layout_height="wrap_content"
-                                    android:text="Grande École/PhD track, academic faculty pipeline"
-                                    android:textSize="14sp"
-                                    android:textColor="#555555" />
-                            </LinearLayout>
-                        </LinearLayout>
-                    </LinearLayout>
-
-                    <!-- Journalist / Editor -->
-                    <com.google.android.material.card.MaterialCardView
-                        android:layout_width="250dp"
-                        android:layout_height="wrap_content"
-                        android:layout_marginEnd="12dp"
-                        app:cardElevation="4dp"
-                        app:cardCornerRadius="12dp"
-                        app:cardBackgroundColor="#FFFFFF"
-                        app:strokeColor="#E0E0E0"
-                        app:strokeWidth="1dp">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal"
-                            android:padding="12dp"
-                            android:gravity="center_vertical">
-
-                            <ImageView
-                                android:layout_width="24dp"
-                                android:layout_height="24dp"
-                                android:src="@drawable/ic_placeholder"
-                                android:layout_marginEnd="12dp"
-                                android:contentDescription="Journalist Icon" />
-
-                            <LinearLayout
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:layout_weight="1"
-                                android:orientation="vertical">
-
-                                <TextView
-                                    android:layout_width="wrap_content"
-                                    android:layout_height="wrap_content"
-                                    android:text="Journalist / Editor"
-                                    android:textStyle="bold"
-                                    android:textSize="16sp"
-                                    android:textColor="#000000" />
-
-                                <TextView
-                                    android:layout_width="wrap_content"
-                                    android:layout_height="wrap_content"
-                                    android:text="Media societies, strong alumni in journalism"
-                                    android:textSize="14sp"
-                                    android:textColor="#555555" />
-                            </LinearLayout>
-                        </LinearLayout>
-                    </com.google.android.material.card.MaterialCardView>
-
-                    <!-- Economist / Policy Analyst -->
-                    <com.google.android.material.card.MaterialCardView
-                        android:layout_width="250dp"
-                        android:layout_height="wrap_content"
-                        android:layout_marginEnd="12dp"
-                        app:cardElevation="4dp"
-                        app:cardCornerRadius="12dp"
-                        app:cardBackgroundColor="#FFFFFF"
-                        app:strokeColor="#E0E0E0"
-                        app:strokeWidth="1dp">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal"
-                            android:padding="12dp"
-                            android:gravity="center_vertical">
-
-                            <ImageView
-                                android:layout_width="24dp"
-                                android:layout_height="24dp"
-                                android:src="@drawable/ic_placeholder"
-                                android:layout_marginEnd="12dp"
-                                android:contentDescription="Economist Icon" />
-
-                            <LinearLayout
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:layout_weight="1"
-                                android:orientation="vertical">
-
-                                <TextView
-                                    android:layout_width="wrap_content"
-                                    android:layout_height="wrap_content"
-                                    android:text="Economist / Policy Analyst"
-                                    android:textStyle="bold"
-                                    android:textSize="16sp"
-                                    android:textColor="#000000" />
-
-                                <TextView
-                                    android:layout_width="wrap_content"
-                                    android:layout_height="wrap_content"
-                                    android:text="Dual degrees, strong policy/program offerings"
-                                    android:textSize="14sp"
-                                    android:textColor="#555555" />
-                            </LinearLayout>
-                        </LinearLayout>
-                    </com.google.android.material.card.MaterialCardView>
-
-                    <!-- PR Officer / Institutional Relations -->
-                    <com.google.android.material.card.MaterialCardView
-                        android:layout_width="250dp"
-                        android:layout_height="wrap_content"
-                        android:layout_marginEnd="12dp"
-                        app:cardElevation="4dp"
-                        app:cardCornerRadius="12dp"
-                        app:cardBackgroundColor="#FFFFFF"
-                        app:strokeColor="#E0E0E0"
-                        app:strokeWidth="1dp">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal"
-                            android:padding="12dp"
-                            android:gravity="center_vertical">
-
-                            <ImageView
-                                android:layout_width="24dp"
-                                android:layout_height="24dp"
-                                android:src="@drawable/ic_placeholder"
-                                android:layout_marginEnd="12dp"
-                                android:contentDescription="PR Officer Icon" />
-
-                            <LinearLayout
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:layout_weight="1"
-                                android:orientation="vertical">
-
-                                <TextView
-                                    android:layout_width="wrap_content"
-                                    android:layout_height="wrap_content"
-                                    android:text="PR Officer / Institutional Relations"
-                                    android:textStyle="bold"
-                                    android:textSize="16sp"
-                                    android:textColor="#000000" />
-
-                                <TextView
-                                    android:layout_width="wrap_content"
-                                    android:layout_height="wrap_content"
-                                    android:text="Public affairs + corporate communications blend"
-                                    android:textSize="14sp"
-                                    android:textColor="#555555" />
-                            </LinearLayout>
-                        </LinearLayout>
-                    </com.google.android.material.card.MaterialCardView>
-
-                    <!-- Social Worker / NGO Executive -->
-                    <com.google.android.material.card.MaterialCardView
-                        android:layout_width="250dp"
-                        android:layout_height="wrap_content"
-                        android:layout_marginEnd="12dp"
-                        app:cardElevation="4dp"
-                        app:cardCornerRadius="12dp"
-                        app:cardBackgroundColor="#FFFFFF"
-                        app:strokeColor="#E0E0E0"
-                        app:strokeWidth="1dp">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="horizontal"
-                            android:padding="12dp"
-                            android:gravity="center_vertical">
-
-                            <ImageView
-                                android:layout_width="24dp"
-                                android:layout_height="24dp"
-                                android:src="@drawable/ic_placeholder"
-                                android:layout_marginEnd="12dp"
-                                android:contentDescription="Social Worker Icon" />
-
-                            <LinearLayout
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:layout_weight="1"
-                                android:orientation="vertical">
-
-                                <TextView
-                                    android:layout_width="wrap_content"
-                                    android:layout_height="wrap_content"
-                                    android:text="Social Worker / NGO Executive"
-                                    android:textStyle="bold"
-                                    android:textSize="16sp"
-                                    android:textColor="#000000" />
-
-                                <TextView
-                                    android:layout_width="wrap_content"
-                                    android:layout_height="wrap_content"
-                                    android:text="Solidaires society, sustainability initiatives"
-                                    android:textSize="14sp"
-                                    android:textColor="#555555" />
-                            </LinearLayout>
-                        </LinearLayout>
-                    </com.google.android.material.card.MaterialCardView>
-
+                        android:layout_weight="1"
+                        android:text="Versatile stream for careers in corporate amp; government"
+                        android:textColor="#333333"
+                        android:textSize="16sp" />
                 </LinearLayout>
-            </HorizontalScrollView>
+            </LinearLayout>
         </LinearLayout>
 
-        <!-- end of career oppurtunities -->
-
-        <TextView
-            android:id="@+id/heading"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Why Choose HEC?"
-            android:textSize="18sp"
-            android:textStyle="bold"
-            android:textColor="#000000"
-            android:layout_marginBottom="12dp" />
-
-        <!-- Card Container -->
-        <LinearLayout
+        <View
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:padding="16dp"
-            android:background="#F0F6FF"
-            android:layout_marginEnd="8dp"
-            android:layout_marginStart="8dp"
+            android:layout_height="16dp" />
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Save"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:backgroundTint="#2563EB"
+            android:layout_marginTop="16dp"
             android:layout_marginBottom="16dp"
-            android:elevation="2dp"
-            android:backgroundTintMode="src_in"
-            android:clipToPadding="false"
-            android:backgroundTint="#F0F6FF"
-            android:layout_gravity="center">
+            android:padding="12dp"
+            android:gravity="center"
+            android:clipToOutline="true"
+            android:outlineProvider="background" />
 
-            <!-- Bullet Point 1 -->
-            <LinearLayout
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:layout_marginBottom="8dp"
-                android:gravity="center_vertical">
-
-                <ImageView
-                    android:layout_width="20dp"
-                    android:layout_height="20dp"
-                    android:src="@drawable/tick1"
-                    android:backgroundTint="#1976D2"
-                    android:layout_marginEnd="8dp" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Strong foundation in humanities and social sciences"
-                    android:textColor="#000000"
-                    android:textSize="14sp" />
-            </LinearLayout>
-
-            <!-- Bullet Point 2 -->
-            <LinearLayout
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:layout_marginBottom="8dp"
-                android:gravity="center_vertical">
-
-                <ImageView
-                    android:layout_width="20dp"
-                    android:layout_height="20dp"
-                    android:src="@drawable/tick1"
-                    android:backgroundTint="#1976D2"
-                    android:layout_marginEnd="8dp" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Ideal for careers in civil services, journalism, law"
-                    android:textColor="#000000"
-                    android:textSize="14sp" />
-            </LinearLayout>
-
-            <!-- Bullet Point 3 -->
-            <LinearLayout
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:layout_marginBottom="8dp"
-                android:gravity="center_vertical">
-
-                <ImageView
-                    android:layout_width="20dp"
-                    android:layout_height="20dp"
-                    android:src="@drawable/tick1"
-                    android:backgroundTint="#1976D2"
-                    android:layout_marginEnd="8dp" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Encourages critical thinking and communication"
-                    android:textColor="#000000"
-                    android:textSize="14sp" />
-            </LinearLayout>
-
-            <!-- Bullet Point 4 -->
-            <LinearLayout
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:layout_marginBottom="8dp"
-                android:gravity="center_vertical">
-
-                <ImageView
-                    android:layout_width="20dp"
-                    android:layout_height="20dp"
-                    android:src="@drawable/tick1"
-                    android:backgroundTint="#1976D2"
-                    android:layout_marginEnd="8dp" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Wide opportunities in commerce and economics"
-                    android:textColor="#000000"
-                    android:textSize="14sp" />
-            </LinearLayout>
-
-            <!-- Bullet Point 5 -->
-            <LinearLayout
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:gravity="center_vertical">
-
-                <ImageView
-                    android:layout_width="20dp"
-                    android:layout_height="20dp"
-                    android:src="@drawable/tick1"
-                    android:backgroundTint="#1976D2"
-                    android:layout_marginEnd="8dp" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Blends analytical, ethical, and creative skills"
-                    android:textColor="#000000"
-                    android:textSize="14sp" />
-            </LinearLayout>
-        </LinearLayout>
 
 
     </LinearLayout>

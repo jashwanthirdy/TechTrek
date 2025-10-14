@@ -4,6 +4,7 @@ import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.widget.EditText
+import android.widget.ImageView
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.widget.doOnTextChanged
@@ -19,6 +20,17 @@ class SavedCoursesActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_savedcourses)
+
+        // Back button to Hamburger menu
+        val btnBack = findViewById<ImageView>(R.id.btnBack)
+        btnBack.setOnClickListener {
+            val intent = Intent(this, HamburgermenuActivity::class.java)
+            val prefs = getSharedPreferences("MyAppPrefs", MODE_PRIVATE)
+            intent.putExtra("USER_NAME", prefs.getString("user_name", "Guest"))
+            intent.putExtra("USER_EMAIL", prefs.getString("user_email", "guest@example.com"))
+            startActivity(intent)
+            finish()
+        }
 
         recyclerView = findViewById(R.id.savedRecyclerView)
         recyclerView.layoutManager = LinearLayoutManager(this)
@@ -38,7 +50,6 @@ class SavedCoursesActivity : AppCompatActivity() {
                 Toast.makeText(this, "${course.title} favorite: ${course.isFavorite}", Toast.LENGTH_SHORT).show()
             },
             onOpenClick = { course ->
-                // Open the corresponding activity
                 val intent = when(course.id) {
                     "mpc" -> Intent(this, MpcActivity::class.java)
                     "bipc" -> Intent(this, BipcActivity::class.java)
@@ -49,6 +60,9 @@ class SavedCoursesActivity : AppCompatActivity() {
                     "eee" -> Intent(this, EeeActivity::class.java)
                     "ece" -> Intent(this, EceActivity::class.java)
                     "it"  -> Intent(this, ItActivity::class.java)
+                    "paramedical" -> Intent(this, ParamedicalActivity::class.java)
+                    "polytechnic" -> Intent(this, PolytechnicActivity::class.java)
+                    "iti" -> Intent(this, ItiActivity::class.java)
                     else -> null
                 }
                 intent?.let { startActivity(it) }

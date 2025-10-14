@@ -48,11 +48,7 @@
                 android:layout_height="0dp"
                 android:layout_weight="1" />
 
-            <ImageView
-                android:layout_width="24dp"
-                android:layout_height="24dp"
-                android:src="@drawable/share1"
-                android:backgroundTint="#000000" />
+
         </LinearLayout>
         <!--  end of Blue Gradient Header -->
 
@@ -820,7 +816,7 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="• Consumer electronics &amp; telecom"
+                                android:text="• Consumer electronics "
                                 android:textSize="14sp"
                                 android:textColor="#555555"
                                 android:paddingTop="2dp" />
@@ -874,7 +870,7 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="• Administrative govt. roles (IAS, IPS)"
+                                android:text="• Administrative govt. roles "
                                 android:textSize="14sp"
                                 android:textColor="#555555"
                                 android:paddingTop="2dp" />

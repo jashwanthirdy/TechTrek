@@ -48,11 +48,7 @@
                 android:layout_height="0dp"
                 android:layout_weight="1" />
 
-            <ImageView
-                android:layout_width="24dp"
-                android:layout_height="24dp"
-                android:src="@drawable/share1"
-                android:backgroundTint="#000000" />
+
         </LinearLayout>
         <!-- End of Header -->
 
@@ -225,7 +221,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Microproc. &amp; MCUs"
+                    android:text="Control Systems"
                     android:textColor="#000000"
                     android:textSize="14sp" />
             </LinearLayout>
@@ -275,7 +271,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Control Systems"
+                    android:text="Microproc. &amp; MCUs"
                     android:textColor="#000000"
                     android:textSize="14sp" />
             </LinearLayout>
@@ -493,11 +489,7 @@
                         android:textStyle="bold"
                         android:textColor="#000000" />
 
-                    <ImageView
-                        android:layout_width="16dp"
-                        android:layout_height="16dp"
-                        android:src="@drawable/ic_arrow_dropdown"
-                        android:backgroundTint="#1A1A1A" />
+
                 </LinearLayout>
 
                 <!-- List Items -->
@@ -583,11 +575,7 @@
                         android:textStyle="bold"
                         android:textColor="#000000" />
 
-                    <ImageView
-                        android:layout_width="16dp"
-                        android:layout_height="16dp"
-                        android:src="@drawable/ic_arrow_dropdown"
-                        android:backgroundTint="#1A1A1A" />
+
                 </LinearLayout>
 
                 <!-- 1 -->
@@ -779,7 +767,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="M.S (Abroad) ECE"
+                    android:text="M.S ECE"
                     android:textColor="#000000"
                     android:textSize="14sp" />
             </LinearLayout>
@@ -879,7 +867,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="MBA (Tech Mgmt.)"
+                    android:text="MBA "
                     android:textColor="#000000"
                     android:textSize="14sp" />
             </LinearLayout>
@@ -1336,6 +1324,7 @@
             android:layout_height="16dp" />
 
         <Button
+            android:id="@+id/btnSave"
             android:layout_width="match_parent"
             android:layout_height="48dp"
             android:text="Save"

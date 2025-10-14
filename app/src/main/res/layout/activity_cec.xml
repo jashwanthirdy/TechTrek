@@ -49,11 +49,7 @@
                 android:layout_height="0dp"
                 android:layout_weight="1" />
 
-            <ImageView
-                android:layout_width="24dp"
-                android:layout_height="24dp"
-                android:src="@drawable/share1"
-                android:backgroundTint="#000000" />
+
         </LinearLayout>
 
         <!-- What is CEC Stream -->
@@ -1168,6 +1164,7 @@
             android:layout_height="16dp" />
 
         <Button
+            android:id="@+id/btnSave"
             android:layout_width="match_parent"
             android:layout_height="48dp"
             android:text="Save"

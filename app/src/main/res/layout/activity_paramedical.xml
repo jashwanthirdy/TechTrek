@@ -26,6 +26,7 @@
 
         <!-- Back Button Icon -->
         <ImageView
+            android:id="@+id/back_icon"
             android:layout_width="24dp"
             android:layout_height="24dp"
             android:src="@drawable/back1"
@@ -53,13 +54,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1" />
 
-        <!-- Share Button Icon -->
-        <ImageView
-            android:layout_width="24dp"
-            android:layout_height="24dp"
-            android:src="@drawable/share1"
-            android:backgroundTint="#000000"
-            android:contentDescription="Share" />
+
 
     </LinearLayout>
     <!-- End of the blue gradient -->
@@ -133,7 +128,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="2–3 Years"
+                    android:text="   2–3 Years"
                     android:textSize="16sp"
                     android:textColor="#000000"
                     android:fontFamily="sans-serif-medium" />
@@ -170,7 +165,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="10th Pass"
+                    android:text="  10th Pass"
                     android:textSize="16sp"
                     android:textColor="#000000"
                     android:fontFamily="sans-serif-medium" />
@@ -206,7 +201,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Healthcare"
+                    android:text=" Health  care"
                     android:textSize="16sp"
                     android:textColor="#000000"
                     android:fontFamily="sans-serif-medium" />
@@ -246,7 +241,9 @@
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="10dp"
                     app:cardElevation="4dp"
-                    app:cardCornerRadius="12dp">
+                    app:cardCornerRadius="12dp"
+                    app:cardBackgroundColor="#FFFFFF"
+                    >
 
                     <LinearLayout
                         android:layout_width="match_parent"
@@ -278,7 +275,8 @@
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="10dp"
                     app:cardElevation="4dp"
-                    app:cardCornerRadius="12dp">
+                    app:cardCornerRadius="12dp" app:cardBackgroundColor="#FFFFFF"
+                    >
 
                     <LinearLayout
                         android:layout_width="match_parent"
@@ -310,7 +308,9 @@
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="10dp"
                     app:cardElevation="4dp"
-                    app:cardCornerRadius="12dp">
+                    app:cardCornerRadius="12dp"
+                    app:cardBackgroundColor="#FFFFFF"
+                    >
 
                     <LinearLayout
                         android:layout_width="match_parent"
@@ -342,7 +342,9 @@
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="10dp"
                     app:cardElevation="4dp"
-                    app:cardCornerRadius="12dp">
+                    app:cardCornerRadius="12dp"
+                    app:cardBackgroundColor="#FFFFFF"
+                    >
 
                     <LinearLayout
                         android:layout_width="match_parent"
@@ -374,7 +376,9 @@
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="10dp"
                     app:cardElevation="4dp"
-                    app:cardCornerRadius="12dp">
+                    app:cardCornerRadius="12dp"
+                    app:cardBackgroundColor="#FFFFFF"
+                    >
 
                     <LinearLayout
                         android:layout_width="match_parent"
@@ -441,7 +445,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="B.Sc Medical Lab Tech"
+                    android:text=" B.Sc OT &amp; Anaesthesia Tech"
                     android:textColor="#000000"
                     android:textSize="14sp"/>
             </LinearLayout>
@@ -487,7 +491,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="B.Sc OT &amp; Anaesthesia Tech"
+                    android:text="B.Sc Medical Lab Tech "
                     android:textColor="#000000"
                     android:textSize="14sp"/>
             </LinearLayout>
@@ -533,7 +537,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="BPT (Physiotherapy)"
+                    android:text="BPT "
                     android:textColor="#000000"
                     android:textSize="14sp"/>
             </LinearLayout>
@@ -847,7 +851,7 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="• Operation theatres, surgery centres"
+                                android:text="• Operation theatres"
                                 android:textSize="14sp"
                                 android:textColor="#555555"
                                 android:paddingTop="2dp" />
@@ -1053,6 +1057,21 @@
         </LinearLayout>
 
         <!-- End of Why Choose paramedical  -->
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Save"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:backgroundTint="#2563EB"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:gravity="center"
+            android:clipToOutline="true"
+            android:outlineProvider="background" />
 
 
 

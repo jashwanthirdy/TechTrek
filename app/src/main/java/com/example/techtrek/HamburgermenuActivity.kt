@@ -2,6 +2,7 @@ package com.example.techtrek
 
 import android.content.Intent
 import android.os.Bundle
+import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
 import androidx.activity.enableEdgeToEdge
@@ -16,10 +17,9 @@ class HamburgermenuActivity : AppCompatActivity() {
 
     private lateinit var menuProfile: LinearLayout
     private lateinit var menuSavedCourses: LinearLayout
-    private lateinit var menuAssessment: LinearLayout
-    private lateinit var menuAI: LinearLayout
     private lateinit var menuSettings: LinearLayout
     private lateinit var logoutButton: TextView
+    private lateinit var ivMenu: ImageView // Added menu icon reference
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -39,16 +39,21 @@ class HamburgermenuActivity : AppCompatActivity() {
         // Bind menu items
         menuProfile = findViewById(R.id.menuProfile)
         menuSavedCourses = findViewById(R.id.menuSavedCourses)
-        menuAssessment = findViewById(R.id.menuAssessment)
-        menuAI = findViewById(R.id.menuAI)
         menuSettings = findViewById(R.id.menuSettings)
         logoutButton = findViewById(R.id.logout_button)
 
-        // Set user info
-        val name = intent.getStringExtra("USER_NAME")
-        val email = intent.getStringExtra("USER_EMAIL")
-        tvUserName.text = name ?: "Guest"
-        tvUserEmail.text = email ?: "guest@example.com"
+        // Bind menu icon
+        ivMenu = findViewById(R.id.ivMenu) // Make sure ImageView has this id in XML
+        ivMenu.setOnClickListener {
+            startActivity(Intent(this, CareerguideActivity::class.java))
+        }
+
+        // Get user info from SharedPreferences
+        val prefs = getSharedPreferences("MyAppPrefs", MODE_PRIVATE)
+        val name = prefs.getString("user_name", "Guest")
+        val email = prefs.getString("user_email", "guest@example.com")
+        tvUserName.text = name
+        tvUserEmail.text = email
 
         // Set click listeners
         menuProfile.setOnClickListener {
@@ -59,20 +64,14 @@ class HamburgermenuActivity : AppCompatActivity() {
             startActivity(Intent(this, SavedCoursesActivity::class.java))
         }
 
-        menuAssessment.setOnClickListener {
-            startActivity(Intent(this, activity_assessmentresult::class.java))
-        }
-
-        menuAI.setOnClickListener {
-            startActivity(Intent(this, AiActivity2::class.java))
-        }
-
         menuSettings.setOnClickListener {
-            startActivity(Intent(this, activity_settings::class.java))
+            startActivity(Intent(this, SettingsActivity::class.java))
         }
 
         logoutButton.setOnClickListener {
-            // TODO: Clear session or navigate to login
+            val intent = Intent(this, WelcomeActivity2::class.java)
+            intent.flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
+            startActivity(intent)
             finish()
         }
     }

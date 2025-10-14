@@ -1,11 +1,14 @@
 package com.example.techtrek.retrofit
 
-import com.example.techtrek.response.LoginResponse
-import com.example.techtrek.response.SignupResponse
+import com.example.techtrek.response.*
 import retrofit2.Call
 import retrofit2.http.Body
 import retrofit2.http.Headers
 import retrofit2.http.POST
+
+// Request/Response models for chatbot
+data class ChatRequest(val message: String)
+data class ChatResponse(val reply: String)
 
 interface ApiService {
 
@@ -17,8 +20,33 @@ interface ApiService {
     @POST("login.php")
     fun loginUser(@Body request: LoginRequest): Call<LoginResponse>
 
-    // chatbot endpoint (career_suggestion.php)
+    // ✅ New endpoint for chatbot
     @Headers("Content-Type: application/json")
-    @POST("career_suggestion.php")
-    fun askBot(@Body request: ChatRequest): Call<ChatResponse>
+    @POST("chatbot.php")
+    fun sendMessage(@Body request: ChatRequest): Call<ChatResponse>
+
+    // ✅ Endpoint to send OTP (sends email + stores in DB)
+    @Headers("Content-Type: application/json")
+    @POST("sendOtp.php")
+    fun sendOtp(@Body request: ForgotPasswordRequest): Call<ForgotPasswordResponse>
+
+    // ✅ Endpoint to verify OTP (checks DB)
+    @Headers("Content-Type: application/json")
+    @POST("verifyOtp.php")
+    fun verifyOtp(@Body request: VerifyOtpRequest): Call<VerifyOtpResponse>
+
+    // ✅ New endpoint for feedback submission
+    @Headers("Content-Type: application/json")
+    @POST("feedback.php")
+    fun sendFeedback(@Body request: FeedbackRequest): Call<FeedbackResponse>
+
+    @Headers("Content-Type: application/json")
+    @POST("update_profile.php")
+    fun updateProfile(@Body request: UpdateProfileRequest): Call<UpdateProfileResponse>
+
+    @Headers("Content-Type: application/json")
+    @POST("resetPassword.php")
+    fun resetPassword(@Body request: ResetPasswordRequest): Call<ResetPasswordResponse>
+
+
 }

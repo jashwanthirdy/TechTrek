@@ -2,9 +2,12 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
     android:orientation="vertical"
     android:background="#FFFFFF"
-    android:padding="24dp">
+    android:padding="24dp"
+    android:id="@+id/main"
+    tools:context=".VerificationActivity">
 
     <!-- Top Navigation Bar -->
     <RelativeLayout
@@ -43,7 +46,6 @@
         android:gravity="center"
         android:layout_marginBottom="48dp"/>
 
-    <!-- Code Input Fields -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -53,93 +55,58 @@
 
         <EditText
             android:id="@+id/code1"
-            android:layout_width="48dp"
-            android:layout_height="56dp"
+            android:layout_width="56dp"
+            android:layout_height="64dp"
             android:background="@drawable/code_input_background"
             android:textSize="20sp"
             android:textStyle="bold"
             android:gravity="center"
             android:inputType="number"
             android:maxLength="1"
-            android:layout_marginEnd="8dp"
-            android:importantForAutofill="no"
-            android:contentDescription="Verification code digit 1"
+            android:layout_marginEnd="12dp"
             android:hint="•"
-            android:focusable="true"/>
+            android:importantForAutofill="no" />
 
         <EditText
             android:id="@+id/code2"
-            android:layout_width="48dp"
-            android:layout_height="56dp"
+            android:layout_width="56dp"
+            android:layout_height="64dp"
             android:background="@drawable/code_input_background"
             android:textSize="20sp"
             android:textStyle="bold"
             android:gravity="center"
             android:inputType="number"
             android:maxLength="1"
-            android:layout_marginEnd="8dp"
-            android:importantForAutofill="no"
-            android:contentDescription="Verification code digit 2"
-            android:hint="•"/>
+            android:layout_marginEnd="12dp"
+            android:hint="•"
+            android:importantForAutofill="no" />
 
         <EditText
             android:id="@+id/code3"
-            android:layout_width="48dp"
-            android:layout_height="56dp"
+            android:layout_width="56dp"
+            android:layout_height="64dp"
             android:background="@drawable/code_input_background"
             android:textSize="20sp"
             android:textStyle="bold"
             android:gravity="center"
             android:inputType="number"
             android:maxLength="1"
-            android:layout_marginEnd="8dp"
-            android:importantForAutofill="no"
-            android:contentDescription="Verification code digit 3"
-            android:hint="•"/>
+            android:layout_marginEnd="12dp"
+            android:hint="•"
+            android:importantForAutofill="no" />
 
         <EditText
             android:id="@+id/code4"
-            android:layout_width="48dp"
-            android:layout_height="56dp"
+            android:layout_width="56dp"
+            android:layout_height="64dp"
             android:background="@drawable/code_input_background"
             android:textSize="20sp"
             android:textStyle="bold"
             android:gravity="center"
             android:inputType="number"
             android:maxLength="1"
-            android:layout_marginEnd="8dp"
-            android:importantForAutofill="no"
-            android:contentDescription="Verification code digit 4"
-            android:hint="•"/>
-
-        <EditText
-            android:id="@+id/code5"
-            android:layout_width="48dp"
-            android:layout_height="56dp"
-            android:background="@drawable/code_input_background"
-            android:textSize="20sp"
-            android:textStyle="bold"
-            android:gravity="center"
-            android:inputType="number"
-            android:maxLength="1"
-            android:layout_marginEnd="8dp"
-            android:importantForAutofill="no"
-            android:contentDescription="Verification code digit 5"
-            android:hint="•"/>
-
-        <EditText
-            android:id="@+id/code6"
-            android:layout_width="48dp"
-            android:layout_height="56dp"
-            android:background="@drawable/code_input_background"
-            android:textSize="20sp"
-            android:textStyle="bold"
-            android:gravity="center"
-            android:inputType="number"
-            android:maxLength="1"
-            android:importantForAutofill="no"
-            android:contentDescription="Verification code digit 6"
-            android:hint="•"/>
+            android:hint="•"
+            android:importantForAutofill="no" />
     </LinearLayout>
 
     <!-- Error Message -->
@@ -175,11 +142,13 @@
         android:textColor="#FFFFFF"
         android:textSize="18sp"
         android:textStyle="bold"
-        android:background="#007AFF"
         android:stateListAnimator="@null"
         android:backgroundTint="#007AFF"
         android:padding="0dp"
         android:layout_marginBottom="24dp"/>
+
+
+
 
     <!-- Disclaimer Text -->
     <TextView

@@ -25,6 +25,7 @@
             android:background="#FFFFFF">
 
             <ImageView
+                android:id="@+id/back_icon"
                 android:layout_width="24dp"
                 android:layout_height="24dp"
                 android:src="@drawable/back1"
@@ -48,14 +49,13 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1" />
 
-            <ImageView
-                android:layout_width="24dp"
-                android:layout_height="24dp"
-                android:src="@drawable/share1"
-                android:backgroundTint="#000000" />
+
         </LinearLayout>
 
         <!-- ITI Banner Card -->
+
+        <!-- Inline Info Cards -->
+
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="179dp"
@@ -69,9 +69,9 @@
                 android:layout_width="64dp"
                 android:layout_height="64dp"
                 android:layout_marginBottom="16dp"
+                android:backgroundTint="#2563EB"
                 android:contentDescription="ITI Icon"
-                android:src="@drawable/iti_icon"
-                android:backgroundTint="#2563EB" />
+                android:src="@drawable/iti_icon" />
 
             <TextView
                 android:layout_width="wrap_content"
@@ -91,7 +91,6 @@
                 android:textStyle="normal" />
         </LinearLayout>
 
-        <!-- Inline Info Cards -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -322,11 +321,7 @@
                             android:textStyle="bold"
                             android:textColor="#000000" />
 
-                        <ImageView
-                            android:layout_width="16dp"
-                            android:layout_height="16dp"
-                            android:src="@drawable/ic_arrow_dropdown"
-                            android:backgroundTint="#1A1A1A" />
+
                     </LinearLayout>
 
                     <!-- Trade List -->
@@ -389,11 +384,7 @@
                             android:textStyle="bold"
                             android:textColor="#000000" />
 
-                        <ImageView
-                            android:layout_width="16dp"
-                            android:layout_height="16dp"
-                            android:src="@drawable/ic_arrow_dropdown"
-                            android:backgroundTint="#1A1A1A" />
+
                     </LinearLayout>
 
                     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingVertical="8dp">
@@ -643,364 +634,392 @@
             android:layout_height="18dp" />
 
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Career Roles After ITI"
-            android:textSize="20sp"
-            android:textStyle="bold"
-            android:textColor="#000000"
-            android:paddingBottom="12dp" />
-
-        <HorizontalScrollView
+        <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+            xmlns:app="http://schemas.android.com/apk/res-auto"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:scrollbars="none">
+            android:layout_height="match_parent"
+            android:background="#FFFFFF">
 
             <LinearLayout
-                android:layout_width="wrap_content"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="horizontal">
+                android:orientation="vertical">
 
-                <!-- Role 1: Electrician -->
-                <com.google.android.material.card.MaterialCardView
-                    android:layout_width="250dp"
+                <!-- Heading -->
+                <TextView
+                    android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginEnd="12dp"
-                    app:cardElevation="4dp"
-                    app:cardCornerRadius="12dp"
-                    app:strokeColor="#E0E0E0"
-                    app:strokeWidth="1dp">
+                    android:text="Career Roles After ITI"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#000000"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- Horizontal Scroll Section -->
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:scrollbars="none">
 
                     <LinearLayout
-                        android:layout_width="match_parent"
+                        android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:orientation="horizontal"
-                        android:padding="12dp"
-                        android:gravity="center_vertical">
+                        android:orientation="horizontal">
 
-                        <ImageView
-                            android:layout_width="24dp"
-                            android:layout_height="24dp"
-                            android:src="@drawable/ic_placeholder"
-                            android:layout_marginEnd="12dp"
-                            android:contentDescription="Electrician Icon" />
-
-                        <LinearLayout
-                            android:layout_width="0dp"
+                        <!-- 1. Electrician -->
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="250dp"
                             android:layout_height="wrap_content"
-                            android:layout_weight="1"
-                            android:orientation="vertical">
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="Electrician"
-                                android:textStyle="bold"
-                                android:textSize="16sp"
-                                android:textColor="#000000" />
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="Installs &amp; maintains electrical systems."
-                                android:textSize="14sp"
-                                android:textColor="#555555" />
-                        </LinearLayout>
-                    </LinearLayout>
-                </com.google.android.material.card.MaterialCardView>
-
-                <!-- Role 2: Fitter -->
-                <com.google.android.material.card.MaterialCardView
-                    android:layout_width="250dp"
-                    android:layout_height="wrap_content"
-                    android:layout_marginEnd="12dp"
-                    app:cardElevation="4dp"
-                    app:cardCornerRadius="12dp"
-                    app:strokeColor="#E0E0E0"
-                    app:strokeWidth="1dp">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="horizontal"
-                        android:padding="12dp"
-                        android:gravity="center_vertical">
-
-                        <ImageView
-                            android:layout_width="24dp"
-                            android:layout_height="24dp"
-                            android:src="@drawable/ic_placeholder"
                             android:layout_marginEnd="12dp"
-                            android:contentDescription="Fitter Icon" />
+                            app:cardElevation="4dp"
+                            app:cardCornerRadius="12dp"
+                            app:strokeColor="#E0E0E0"
+                            app:strokeWidth="1dp"
+                            app:cardBackgroundColor="@android:color/white">
 
-                        <LinearLayout
-                            android:layout_width="0dp"
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:background="#EFF6FF"
+                                android:padding="12dp"
+                                android:gravity="center_vertical">
+
+                                <ImageView
+                                    android:layout_width="24dp"
+                                    android:layout_height="24dp"
+                                    android:src="@drawable/ic_placeholder"
+                                    android:layout_marginEnd="12dp"
+                                    android:contentDescription="Electrician Icon" />
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="Electrician"
+                                        android:textStyle="bold"
+                                        android:textSize="16sp"
+                                        android:textColor="#000000" />
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="Installs and maintains electrical systems"
+                                        android:textSize="14sp"
+                                        android:textColor="#555555" />
+                                </LinearLayout>
+                            </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <!-- 2. Fitter -->
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="250dp"
                             android:layout_height="wrap_content"
-                            android:layout_weight="1"
-                            android:orientation="vertical">
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="Fitter"
-                                android:textStyle="bold"
-                                android:textSize="16sp"
-                                android:textColor="#000000" />
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="Assembles &amp; fits mechanical parts."
-                                android:textSize="14sp"
-                                android:textColor="#555555" />
-                        </LinearLayout>
-                    </LinearLayout>
-                </com.google.android.material.card.MaterialCardView>
-
-                <!-- Role 3: Welder -->
-                <com.google.android.material.card.MaterialCardView
-                    android:layout_width="250dp"
-                    android:layout_height="wrap_content"
-                    android:layout_marginEnd="12dp"
-                    app:cardElevation="4dp"
-                    app:cardCornerRadius="12dp"
-                    app:strokeColor="#E0E0E0"
-                    app:strokeWidth="1dp">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="horizontal"
-                        android:padding="12dp"
-                        android:gravity="center_vertical">
-
-                        <ImageView
-                            android:layout_width="24dp"
-                            android:layout_height="24dp"
-                            android:src="@drawable/ic_placeholder"
                             android:layout_marginEnd="12dp"
-                            android:contentDescription="Welder Icon" />
+                            app:cardElevation="4dp"
+                            app:cardCornerRadius="12dp"
+                            app:strokeColor="#E0E0E0"
+                            app:strokeWidth="1dp"
+                            app:cardBackgroundColor="@android:color/white">
 
-                        <LinearLayout
-                            android:layout_width="0dp"
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:background="#EFF6FF"
+                                android:padding="12dp"
+                                android:gravity="center_vertical">
+
+                                <ImageView
+                                    android:layout_width="24dp"
+                                    android:layout_height="24dp"
+                                    android:src="@drawable/ic_placeholder"
+                                    android:layout_marginEnd="12dp"
+                                    android:contentDescription="Fitter Icon" />
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="Fitter"
+                                        android:textStyle="bold"
+                                        android:textSize="16sp"
+                                        android:textColor="#000000" />
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="Assembles and fits mechanical parts"
+                                        android:textSize="14sp"
+                                        android:textColor="#555555" />
+                                </LinearLayout>
+                            </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <!-- 3. Welder -->
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="250dp"
                             android:layout_height="wrap_content"
-                            android:layout_weight="1"
-                            android:orientation="vertical">
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="Welder"
-                                android:textStyle="bold"
-                                android:textSize="16sp"
-                                android:textColor="#000000" />
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="Joins metal parts using welding techniques."
-                                android:textSize="14sp"
-                                android:textColor="#555555" />
-                        </LinearLayout>
-                    </LinearLayout>
-                </com.google.android.material.card.MaterialCardView>
-
-                <!-- Role 4: Mechanic (Motor Vehicle) -->
-                <com.google.android.material.card.MaterialCardView
-                    android:layout_width="250dp"
-                    android:layout_height="wrap_content"
-                    android:layout_marginEnd="12dp"
-                    app:cardElevation="4dp"
-                    app:cardCornerRadius="12dp"
-                    app:strokeColor="#E0E0E0"
-                    app:strokeWidth="1dp">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="horizontal"
-                        android:padding="12dp"
-                        android:gravity="center_vertical">
-
-                        <ImageView
-                            android:layout_width="24dp"
-                            android:layout_height="24dp"
-                            android:src="@drawable/ic_placeholder"
                             android:layout_marginEnd="12dp"
-                            android:contentDescription="Mechanic Icon" />
+                            app:cardElevation="4dp"
+                            app:cardCornerRadius="12dp"
+                            app:strokeColor="#E0E0E0"
+                            app:strokeWidth="1dp"
+                            app:cardBackgroundColor="@android:color/white">
 
-                        <LinearLayout
-                            android:layout_width="0dp"
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:background="#EFF6FF"
+                                android:padding="12dp"
+                                android:gravity="center_vertical">
+
+                                <ImageView
+                                    android:layout_width="24dp"
+                                    android:layout_height="24dp"
+                                    android:src="@drawable/ic_placeholder"
+                                    android:layout_marginEnd="12dp"
+                                    android:contentDescription="Welder Icon" />
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="Welder"
+                                        android:textStyle="bold"
+                                        android:textSize="16sp"
+                                        android:textColor="#000000" />
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="Joins metal parts using welding techniques"
+                                        android:textSize="14sp"
+                                        android:textColor="#555555" />
+                                </LinearLayout>
+                            </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <!-- 4. Motor Vehicle Mechanic -->
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="250dp"
                             android:layout_height="wrap_content"
-                            android:layout_weight="1"
-                            android:orientation="vertical">
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="Motor Vehicle Mechanic"
-                                android:textStyle="bold"
-                                android:textSize="16sp"
-                                android:textColor="#000000" />
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="Repairs and maintains vehicles."
-                                android:textSize="14sp"
-                                android:textColor="#555555" />
-                        </LinearLayout>
-                    </LinearLayout>
-                </com.google.android.material.card.MaterialCardView>
-
-                <!-- Role 5: Draughtsman (Civil) -->
-                <com.google.android.material.card.MaterialCardView
-                    android:layout_width="250dp"
-                    android:layout_height="wrap_content"
-                    android:layout_marginEnd="12dp"
-                    app:cardElevation="4dp"
-                    app:cardCornerRadius="12dp"
-                    app:strokeColor="#E0E0E0"
-                    app:strokeWidth="1dp">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="horizontal"
-                        android:padding="12dp"
-                        android:gravity="center_vertical">
-
-                        <ImageView
-                            android:layout_width="24dp"
-                            android:layout_height="24dp"
-                            android:src="@drawable/ic_placeholder"
                             android:layout_marginEnd="12dp"
-                            android:contentDescription="Draughtsman Icon" />
+                            app:cardElevation="4dp"
+                            app:cardCornerRadius="12dp"
+                            app:strokeColor="#E0E0E0"
+                            app:strokeWidth="1dp"
+                            app:cardBackgroundColor="@android:color/white">
 
-                        <LinearLayout
-                            android:layout_width="0dp"
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:background="#EFF6FF"
+                                android:padding="12dp"
+                                android:gravity="center_vertical">
+
+                                <ImageView
+                                    android:layout_width="24dp"
+                                    android:layout_height="24dp"
+                                    android:src="@drawable/ic_placeholder"
+                                    android:layout_marginEnd="12dp"
+                                    android:contentDescription="Mechanic Icon" />
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="Motor Vehicle Mechanic"
+                                        android:textStyle="bold"
+                                        android:textSize="16sp"
+                                        android:textColor="#000000" />
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="Repairs and maintains vehicles"
+                                        android:textSize="14sp"
+                                        android:textColor="#555555" />
+                                </LinearLayout>
+                            </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <!-- 5. Draughtsman (Civil) -->
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="250dp"
                             android:layout_height="wrap_content"
-                            android:layout_weight="1"
-                            android:orientation="vertical">
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="Draughtsman (Civil)"
-                                android:textStyle="bold"
-                                android:textSize="16sp"
-                                android:textColor="#000000" />
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="Prepares technical drawings."
-                                android:textSize="14sp"
-                                android:textColor="#555555" />
-                        </LinearLayout>
-                    </LinearLayout>
-                </com.google.android.material.card.MaterialCardView>
-
-                <!-- Role 6: Computer Operator (COPA) -->
-                <com.google.android.material.card.MaterialCardView
-                    android:layout_width="250dp"
-                    android:layout_height="wrap_content"
-                    android:layout_marginEnd="12dp"
-                    app:cardElevation="4dp"
-                    app:cardCornerRadius="12dp"
-                    app:strokeColor="#E0E0E0"
-                    app:strokeWidth="1dp">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="horizontal"
-                        android:padding="12dp"
-                        android:gravity="center_vertical">
-
-                        <ImageView
-                            android:layout_width="24dp"
-                            android:layout_height="24dp"
-                            android:src="@drawable/ic_placeholder"
                             android:layout_marginEnd="12dp"
-                            android:contentDescription="COPA Icon" />
+                            app:cardElevation="4dp"
+                            app:cardCornerRadius="12dp"
+                            app:strokeColor="#E0E0E0"
+                            app:strokeWidth="1dp"
+                            app:cardBackgroundColor="@android:color/white">
 
-                        <LinearLayout
-                            android:layout_width="0dp"
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:background="#EFF6FF"
+                                android:padding="12dp"
+                                android:gravity="center_vertical">
+
+                                <ImageView
+                                    android:layout_width="24dp"
+                                    android:layout_height="24dp"
+                                    android:src="@drawable/ic_placeholder"
+                                    android:layout_marginEnd="12dp"
+                                    android:contentDescription="Draughtsman Icon" />
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="Draughtsman (Civil)"
+                                        android:textStyle="bold"
+                                        android:textSize="16sp"
+                                        android:textColor="#000000" />
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="Prepares technical drawings and blueprints"
+                                        android:textSize="14sp"
+                                        android:textColor="#555555" />
+                                </LinearLayout>
+                            </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <!-- 6. COPA -->
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="250dp"
                             android:layout_height="wrap_content"
-                            android:layout_weight="1"
-                            android:orientation="vertical">
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="COPA"
-                                android:textStyle="bold"
-                                android:textSize="16sp"
-                                android:textColor="#000000" />
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="Handles basic computer operations."
-                                android:textSize="14sp"
-                                android:textColor="#555555" />
-                        </LinearLayout>
-                    </LinearLayout>
-                </com.google.android.material.card.MaterialCardView>
-
-                <!-- Role 7: Sewing Machine Operator -->
-                <com.google.android.material.card.MaterialCardView
-                    android:layout_width="250dp"
-                    android:layout_height="wrap_content"
-                    android:layout_marginEnd="0dp"
-                    app:cardElevation="4dp"
-                    app:cardCornerRadius="12dp"
-                    app:strokeColor="#E0E0E0"
-                    app:strokeWidth="1dp">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="horizontal"
-                        android:padding="12dp"
-                        android:gravity="center_vertical">
-
-                        <ImageView
-                            android:layout_width="24dp"
-                            android:layout_height="24dp"
-                            android:src="@drawable/ic_placeholder"
                             android:layout_marginEnd="12dp"
-                            android:contentDescription="Sewing Icon" />
+                            app:cardElevation="4dp"
+                            app:cardCornerRadius="12dp"
+                            app:strokeColor="#E0E0E0"
+                            app:strokeWidth="1dp"
+                            app:cardBackgroundColor="@android:color/white">
 
-                        <LinearLayout
-                            android:layout_width="0dp"
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:background="#EFF6FF"
+                                android:padding="12dp"
+                                android:gravity="center_vertical">
+
+                                <ImageView
+                                    android:layout_width="24dp"
+                                    android:layout_height="24dp"
+                                    android:src="@drawable/ic_placeholder"
+                                    android:layout_marginEnd="12dp"
+                                    android:contentDescription="COPA Icon" />
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="COPA"
+                                        android:textStyle="bold"
+                                        android:textSize="16sp"
+                                        android:textColor="#000000" />
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="Handles basic computer operations"
+                                        android:textSize="14sp"
+                                        android:textColor="#555555" />
+                                </LinearLayout>
+                            </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <!-- 7. Sewing Machine Operator -->
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="250dp"
                             android:layout_height="wrap_content"
-                            android:layout_weight="1"
-                            android:orientation="vertical">
+                            app:cardElevation="4dp"
+                            app:cardCornerRadius="12dp"
+                            app:strokeColor="#E0E0E0"
+                            app:strokeWidth="1dp"
+                            app:cardBackgroundColor="@android:color/white">
 
-                            <TextView
-                                android:layout_width="wrap_content"
+                            <LinearLayout
+                                android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:text="Sewing Machine Operator"
-                                android:textStyle="bold"
-                                android:textSize="16sp"
-                                android:textColor="#000000" />
+                                android:orientation="horizontal"
+                                android:background="#EFF6FF"
+                                android:padding="12dp"
+                                android:gravity="center_vertical">
 
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:text="Operates and maintains sewing machines."
-                                android:textSize="14sp"
-                                android:textColor="#555555" />
-                        </LinearLayout>
+                                <ImageView
+                                    android:layout_width="24dp"
+                                    android:layout_height="24dp"
+                                    android:src="@drawable/ic_placeholder"
+                                    android:layout_marginEnd="12dp"
+                                    android:contentDescription="Sewing Icon" />
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="Sewing Machine Operator"
+                                        android:textStyle="bold"
+                                        android:textSize="16sp"
+                                        android:textColor="#000000" />
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="Operates and maintains sewing machines"
+                                        android:textSize="14sp"
+                                        android:textColor="#555555" />
+                                </LinearLayout>
+                            </LinearLayout>
+                        </com.google.android.material.card.MaterialCardView>
+
                     </LinearLayout>
-                </com.google.android.material.card.MaterialCardView>
-
+                </HorizontalScrollView>
             </LinearLayout>
-        </HorizontalScrollView>
-        <!-- end of career roles-->
+        </ScrollView>
+
 
         <View
             android:layout_width="match_parent"
@@ -1148,6 +1167,21 @@
                     android:textSize="14sp" />
             </LinearLayout>
         </LinearLayout>
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Save"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:backgroundTint="#2563EB"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:gravity="center"
+            android:clipToOutline="true"
+            android:outlineProvider="background" />
 
 
 

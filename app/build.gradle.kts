@@ -52,6 +52,11 @@ dependencies {
     implementation ("com.google.code.gson:gson:2.10.1") // or latest version
     implementation ("com.squareup.retrofit2:converter-gson:2.9.0")
     implementation("com.google.code.gson:gson:2.10.1")
+    implementation("com.android.volley:volley:1.2.1")
+    implementation("com.android.billingclient:billing-ktx:6.1.0")
+    implementation("com.android.billingclient:billing-ktx:6.2.1")
+
+
 
 
 

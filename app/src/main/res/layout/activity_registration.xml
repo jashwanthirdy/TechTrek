@@ -86,12 +86,14 @@
                 android:inputType="textEmailAddress" />
 
             <ImageView
+                android:id="@+id/ivEmailTick"
                 android:layout_width="20dp"
                 android:layout_height="20dp"
                 android:layout_alignParentEnd="true"
                 android:layout_centerVertical="true"
                 android:layout_marginEnd="16dp"
-                android:src="@drawable/tick1" />
+                android:src="@drawable/tick1"
+                android:visibility="invisible" />
         </RelativeLayout>
 
         <!-- Password -->
@@ -142,20 +144,15 @@
             android:paddingVertical="4dp">
 
             <View
+                android:id="@+id/strengthBar1"
                 android:layout_width="0dp"
                 android:layout_height="4dp"
                 android:layout_marginEnd="4dp"
                 android:layout_weight="1"
-                android:background="#34C759" />
+                android:background="#E0E0E0" />
 
             <View
-                android:layout_width="0dp"
-                android:layout_height="4dp"
-                android:layout_marginHorizontal="2dp"
-                android:layout_weight="1"
-                android:background="#34C759" />
-
-            <View
+                android:id="@+id/strengthBar2"
                 android:layout_width="0dp"
                 android:layout_height="4dp"
                 android:layout_marginHorizontal="2dp"
@@ -163,6 +160,15 @@
                 android:background="#E0E0E0" />
 
             <View
+                android:id="@+id/strengthBar3"
+                android:layout_width="0dp"
+                android:layout_height="4dp"
+                android:layout_marginHorizontal="2dp"
+                android:layout_weight="1"
+                android:background="#E0E0E0" />
+
+            <View
+                android:id="@+id/strengthBar4"
                 android:layout_width="0dp"
                 android:layout_height="4dp"
                 android:layout_marginStart="4dp"

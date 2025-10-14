@@ -1,0 +1,1172 @@
+{
+  "Software Engineer": {
+    "10th": "Focus on Mathematics & Science basics",
+    "12th": "Choose MPC (Maths, Physics, Chemistry)",
+    "UG": "B.Tech / B.Sc in Computer Science, IT, or related fields",
+    "PG": "M.Tech / MS (optional for specialization)",
+    "Skills": "Programming, problem-solving, software development, internships"
+  },
+  "Web Developer": {
+    "10th": "Learn basic computer skills",
+    "12th": "MPC or Commerce with Computer Science",
+    "UG": "B.Sc IT / BCA / B.Tech (CSE/IT)",
+    "PG": "MCA / M.Tech (optional)",
+    "Skills": "HTML, CSS, JavaScript, frameworks, projects"
+  },
+  "Mobile App Developer": {
+    "10th": "Basic computer knowledge",
+    "12th": "MPC or Commerce with Computer Applications",
+    "UG": "BCA / B.Tech in CSE/IT",
+    "PG": "MCA / MS (optional)",
+    "Skills": "Java, Kotlin, Swift, Flutter, React Native"
+  },
+  "Data Scientist": {
+    "10th": "Focus on Maths & Statistics",
+    "12th": "MPC (Maths, Physics, Chemistry)",
+    "UG": "B.Sc Data Science / B.Tech CSE / B.Sc Statistics",
+    "PG": "M.Sc Data Science / MS Analytics",
+    "Skills": "Python, R, SQL, Machine Learning, Data Analysis"
+  },
+  "Machine Learning Engineer": {
+    "10th": "Maths & Logic",
+    "12th": "MPC with Computer Science",
+    "UG": "B.Tech AI/ML / CSE",
+    "PG": "M.Tech AI / MS AI",
+    "Skills": "Deep Learning, TensorFlow, ML models"
+  },
+  "Artificial Intelligence Specialist": {
+    "10th": "Strong in Maths & Science",
+    "12th": "MPC with Computer Science",
+    "UG": "B.Tech CSE (AI/ML specialization)",
+    "PG": "M.Tech AI / MS AI",
+    "Skills": "Neural networks, NLP, AI frameworks"
+  },
+  "Cybersecurity Analyst": {
+    "10th": "Computer basics",
+    "12th": "MPC or Commerce with Computer Applications",
+    "UG": "B.Tech CSE / BCA / B.Sc Cybersecurity",
+    "PG": "M.Tech Cybersecurity / Ethical Hacking Certifications",
+    "Skills": "Networking, ethical hacking, penetration testing"
+  },
+  "Cloud Engineer": {
+    "10th": "Focus on Computers & Maths",
+    "12th": "MPC (Maths, Physics, Chemistry)",
+    "UG": "B.Tech CSE / IT / Cloud Computing",
+    "PG": "M.Tech Cloud Computing / Certifications (AWS, Azure)",
+    "Skills": "Cloud platforms, virtualization, DevOps"
+  },
+  "DevOps Engineer": {
+    "10th": "Basic IT knowledge",
+    "12th": "MPC with Computer Science",
+    "UG": "B.Tech CSE/IT / BCA",
+    "PG": "M.Tech / MCA (optional)",
+    "Skills": "Automation, CI/CD, Linux, scripting"
+  },
+  "Database Administrator": {
+    "10th": "Maths & Computer basics",
+    "12th": "MPC / Commerce with Computers",
+    "UG": "BCA / B.Sc IT / B.Tech CSE",
+    "PG": "MCA / M.Tech (optional)",
+    "Skills": "SQL, Oracle, Database management"
+  },
+  "Network Engineer": {
+    "10th": "Computer basics",
+    "12th": "MPC or Commerce with Computer Science",
+    "UG": "B.Tech CSE / BCA / B.Sc Networking",
+    "PG": "M.Tech / Networking Certifications (CCNA, CCNP)",
+    "Skills": "Networking, troubleshooting, security"
+  },
+  "IT Support Specialist": {
+    "10th": "General computer literacy",
+    "12th": "Any stream with Computers",
+    "UG": "Diploma / BCA / B.Sc IT",
+    "PG": "Optional certifications",
+    "Skills": "Hardware, software troubleshooting, communication"
+  },
+  "Game Developer": {
+    "10th": "Interest in Computers & Gaming",
+    "12th": "MPC or Commerce with Computers",
+    "UG": "B.Tech CSE/Game Design / BCA",
+    "PG": "M.Tech Game Development (optional)",
+    "Skills": "Unity, Unreal Engine, C++, Game design"
+  },
+  "UI/UX Designer": {
+    "10th": "Creative & IT basics",
+    "12th": "Any stream (preferably with Computers/Arts)",
+    "UG": "B.Des / B.Sc in UI/UX / Graphic Design",
+    "PG": "M.Des (optional)",
+    "Skills": "Wireframing, Figma, Adobe XD, Design thinking"
+  },
+  "Blockchain Developer": {
+    "10th": "Maths & Computers",
+    "12th": "MPC with Computer Science",
+    "UG": "B.Tech CSE / IT with Blockchain specialization",
+    "PG": "M.Tech Blockchain / Certifications",
+    "Skills": "Smart contracts, Ethereum, Solidity"
+  },
+  "Mechanical Engineer": {
+    "10th": "Maths & Science",
+    "12th": "MPC (Maths, Physics, Chemistry)",
+    "UG": "B.Tech Mechanical Engineering",
+    "PG": "M.Tech / MS Mechanical",
+    "Skills": "CAD, thermodynamics, manufacturing"
+  },
+  "Civil Engineer": {
+    "10th": "Maths & Science",
+    "12th": "MPC (Maths, Physics, Chemistry)",
+    "UG": "B.Tech Civil Engineering",
+    "PG": "M.Tech / MS Civil",
+    "Skills": "Structural design, AutoCAD, construction management"
+  },
+  "Electrical Engineer": {
+    "10th": "Maths & Physics",
+    "12th": "MPC",
+    "UG": "B.Tech Electrical Engineering",
+    "PG": "M.Tech / MS Electrical",
+    "Skills": "Circuit design, power systems, electronics"
+  },
+  "Electronics Engineer": {
+    "10th": "Maths & Science",
+    "12th": "MPC",
+    "UG": "B.Tech Electronics / ECE",
+    "PG": "M.Tech Electronics",
+    "Skills": "VLSI, microprocessors, communication systems"
+  },
+  "Chemical Engineer": {
+    "10th": "Chemistry & Maths",
+    "12th": "MPC",
+    "UG": "B.Tech Chemical Engineering",
+    "PG": "M.Tech Chemical",
+    "Skills": "Process design, chemical analysis, safety management"
+  },
+  "Aerospace Engineer": {
+    "10th": "Maths & Physics",
+    "12th": "MPC",
+    "UG": "B.Tech Aerospace Engineering",
+    "PG": "M.Tech Aerospace",
+    "Skills": "Aircraft design, propulsion, aerodynamics"
+  },
+  "Automobile Engineer": {
+    "10th": "Maths & Science",
+    "12th": "MPC",
+    "UG": "B.Tech Automobile Engineering",
+    "PG": "M.Tech Automobile",
+    "Skills": "Vehicle design, automotive systems, CAD"
+  },
+  "Biomedical Engineer": {
+    "10th": "Biology & Physics",
+    "12th": "BiPC (Biology, Physics, Chemistry)",
+    "UG": "B.Tech Biomedical Engineering",
+    "PG": "M.Tech Biomedical",
+    "Skills": "Medical devices, bioinstrumentation, healthcare technology"
+  },
+  "Environmental Engineer": {
+    "10th": "Science subjects",
+    "12th": "MPC or BiPC",
+    "UG": "B.Tech Environmental Engineering",
+    "PG": "M.Tech Environmental",
+    "Skills": "Pollution control, waste management, sustainability"
+  },
+  "Industrial Engineer": {
+    "10th": "Maths & Science",
+    "12th": "MPC",
+    "UG": "B.Tech Industrial Engineering",
+    "PG": "M.Tech Industrial",
+    "Skills": "Operations, supply chain, optimization"
+  },
+
+
+
+  "Doctor (MBBS)": {
+    "10th": "Focus on Science subjects (Biology, Physics, Chemistry)",
+    "12th": "Choose BiPC (Biology, Physics, Chemistry)",
+    "UG": "MBBS",
+    "PG": "MD / MS Specialization",
+    "Skills": "Medical knowledge, clinical practice, empathy, problem-solving"
+  },
+  "Dentist": {
+    "10th": "Science basics",
+    "12th": "BiPC (Biology, Physics, Chemistry)",
+    "UG": "BDS (Bachelor of Dental Surgery)",
+    "PG": "MDS (Master of Dental Surgery)",
+    "Skills": "Dental care, surgery, patient management"
+  },
+  "Nurse": {
+    "10th": "Biology basics",
+    "12th": "BiPC (Biology, Physics, Chemistry)",
+    "UG": "B.Sc Nursing / GNM",
+    "PG": "M.Sc Nursing (optional)",
+    "Skills": "Patient care, first aid, clinical skills, empathy"
+  },
+  "Physiotherapist": {
+    "10th": "Biology & Health Science",
+    "12th": "BiPC",
+    "UG": "BPT (Bachelor of Physiotherapy)",
+    "PG": "MPT (optional)",
+    "Skills": "Rehabilitation, exercise therapy, anatomy knowledge"
+  },
+  "Pharmacist": {
+    "10th": "Science basics",
+    "12th": "BiPC (Biology, Physics, Chemistry)",
+    "UG": "B.Pharm (Bachelor of Pharmacy)",
+    "PG": "M.Pharm (optional)",
+    "Skills": "Pharmacology, drug formulation, patient counseling"
+  },
+  "Veterinarian": {
+    "10th": "Biology basics",
+    "12th": "BiPC",
+    "UG": "BVSc (Bachelor of Veterinary Science)",
+    "PG": "MVSc (optional)",
+    "Skills": "Animal care, surgery, diagnostics, compassion"
+  },
+  "Surgeon": {
+    "10th": "Science focus",
+    "12th": "BiPC",
+    "UG": "MBBS",
+    "PG": "MS in General Surgery / Super Specialization",
+    "Skills": "Surgical precision, medical expertise, decision-making"
+  },
+  "Radiologist": {
+    "10th": "Biology & Physics",
+    "12th": "BiPC",
+    "UG": "MBBS",
+    "PG": "MD in Radiology",
+    "Skills": "Medical imaging, diagnostics, technology handling"
+  },
+  "Psychiatrist": {
+    "10th": "Science subjects",
+    "12th": "BiPC",
+    "UG": "MBBS",
+    "PG": "MD in Psychiatry",
+    "Skills": "Mental health care, counseling, patient empathy"
+  },
+  "Dietitian/Nutritionist": {
+    "10th": "Biology basics",
+    "12th": "BiPC / Home Science",
+    "UG": "B.Sc Nutrition / Dietetics",
+    "PG": "M.Sc Clinical Nutrition",
+    "Skills": "Meal planning, diet management, health counseling"
+  },
+  "Chartered Accountant": {
+    "10th": "Maths basics",
+    "12th": "Commerce",
+    "UG": "B.Com (optional)",
+    "Professional": "CA Foundation → CA Intermediate → Articleship → CA Final",
+    "Skills": "Accounting, taxation, auditing, finance"
+  },
+  "Company Secretary": {
+    "10th": "Maths & Business basics",
+    "12th": "Commerce",
+    "UG": "B.Com (optional)",
+    "Professional": "CS Foundation → Executive → Professional",
+    "Skills": "Corporate law, compliance, governance"
+  },
+  "Cost Accountant": {
+    "10th": "Maths & Accounting",
+    "12th": "Commerce",
+    "UG": "B.Com (optional)",
+    "Professional": "CMA Foundation → Intermediate → Final",
+    "Skills": "Cost management, auditing, financial analysis"
+  },
+  "Investment Banker": {
+    "10th": "Maths & Economics basics",
+    "12th": "Commerce / MPC",
+    "UG": "B.Com / BBA / Economics / Finance",
+    "PG": "MBA Finance",
+    "Skills": "Financial modeling, risk analysis, communication"
+  },
+  "Financial Analyst": {
+    "10th": "Maths & Business basics",
+    "12th": "Commerce / MPC",
+    "UG": "BBA / B.Com / Economics",
+    "PG": "MBA Finance / CFA",
+    "Skills": "Excel, valuation, data analysis, reporting"
+  },
+  "Stock Broker": {
+    "10th": "Maths basics",
+    "12th": "Commerce / MPC",
+    "UG": "B.Com / BBA Finance / Economics",
+    "Professional": "NISM/SEBI Certification",
+    "Skills": "Trading, stock analysis, risk management"
+  },
+  "Business Analyst": {
+    "10th": "Analytical thinking",
+    "12th": "Any stream",
+    "UG": "BBA / B.Com / B.Tech",
+    "PG": "MBA (optional)",
+    "Skills": "Data analysis, business modeling, communication"
+  },
+  "Management Consultant": {
+    "10th": "Logical skills",
+    "12th": "Any stream",
+    "UG": "BBA / B.Com / Economics",
+    "PG": "MBA",
+    "Skills": "Problem-solving, strategy, client management"
+  },
+  "Entrepreneur": {
+    "10th": "Creativity & problem-solving",
+    "12th": "Any stream",
+    "UG": "BBA / B.Com / Any degree",
+    "PG": "MBA (optional)",
+    "Skills": "Innovation, risk-taking, leadership"
+  },
+  "Human Resource Manager": {
+    "10th": "Communication & People skills",
+    "12th": "Any stream",
+    "UG": "BBA / B.Com / BA Psychology",
+    "PG": "MBA HR",
+    "Skills": "Recruitment, employee relations, leadership"
+  },
+  "Lawyer": {
+    "10th": "Debate & communication skills",
+    "12th": "Any stream",
+    "UG": "BA LLB (5 years) or LLB (after graduation)",
+    "PG": "LLM (optional)",
+    "Skills": "Legal knowledge, research, advocacy"
+  },
+  "Judge": {
+    "10th": "Focus on communication & logic",
+    "12th": "Any stream",
+    "UG": "LLB",
+    "PG": "Judicial Services Exam clearance",
+    "Skills": "Law interpretation, fairness, critical thinking"
+  },
+  "Civil Services (IAS/IPS/IFS)": {
+    "10th": "Focus on General Knowledge",
+    "12th": "Any stream",
+    "UG": "Any Bachelor's degree",
+    "Exam": "UPSC Civil Services Exam",
+    "Skills": "Leadership, decision-making, writing skills"
+  },
+  "Police Officer": {
+    "10th": "Discipline & physical fitness",
+    "12th": "Any stream",
+    "UG": "BA / B.Sc / B.Com (any stream)",
+    "Exam": "Police Recruitment (State/National level)",
+    "Skills": "Law enforcement, fitness, investigation"
+  },
+
+
+
+
+  "Teacher": {
+    "10th": "Focus on communication & subject basics",
+    "12th": "Any stream based on subject interest",
+    "UG": "B.A / B.Sc / B.Com + B.Ed",
+    "PG": "M.Ed / Master's in subject",
+    "Skills": "Teaching, communication, patience"
+  },
+  "Professor": {
+    "10th": "Strong academics",
+    "12th": "Any stream",
+    "UG": "Bachelor's in subject",
+    "PG": "Master's + PhD",
+    "Skills": "Research, lecturing, writing"
+  },
+  "Research Scientist": {
+    "10th": "Maths & Science focus",
+    "12th": "MPC / BiPC",
+    "UG": "B.Sc / B.Tech",
+    "PG": "M.Sc / M.Tech + PhD",
+    "Skills": "Critical thinking, lab work, innovation"
+  },
+  "Data Scientist": {
+    "10th": "Maths & Computers",
+    "12th": "MPC",
+    "UG": "B.Tech / B.Sc Computer Science / Statistics",
+    "PG": "M.Tech / Data Science specialization",
+    "Skills": "Python, ML, AI, data analytics"
+  },
+  "Statistician": {
+    "10th": "Maths basics",
+    "12th": "MPC / Commerce with Maths",
+    "UG": "B.Sc Statistics / Mathematics",
+    "PG": "M.Sc Statistics",
+    "Skills": "Data interpretation, probability, analysis"
+  },
+  "Economist": {
+    "10th": "Social science & Maths",
+    "12th": "Commerce / Arts (Economics)",
+    "UG": "B.A / B.Sc Economics",
+    "PG": "M.A Economics / PhD",
+    "Skills": "Economic analysis, research, policy-making"
+  },
+  "Sociologist": {
+    "10th": "Social studies focus",
+    "12th": "Arts / Humanities",
+    "UG": "B.A Sociology",
+    "PG": "M.A Sociology / PhD",
+    "Skills": "Research, observation, social analysis"
+  },
+  "Psychologist": {
+    "10th": "Biology & Social science basics",
+    "12th": "Arts / Science (Psychology/Biology)",
+    "UG": "B.A / B.Sc Psychology",
+    "PG": "M.A / M.Sc Psychology",
+    "Skills": "Counseling, testing, analysis"
+  },
+  "Social Worker": {
+    "10th": "Interest in society & people",
+    "12th": "Any stream",
+    "UG": "B.A Social Work / Sociology / Psychology",
+    "PG": "MSW (Master of Social Work)",
+    "Skills": "Empathy, communication, problem-solving"
+  },
+  "Journalist": {
+    "10th": "Writing & general knowledge",
+    "12th": "Any stream",
+    "UG": "B.A Journalism / Mass Communication",
+    "PG": "M.A Journalism (optional)",
+    "Skills": "Writing, reporting, communication"
+  },
+  "Editor": {
+    "10th": "Strong grammar & writing",
+    "12th": "Any stream",
+    "UG": "B.A English / Journalism / Mass Communication",
+    "Skills": "Proofreading, editing, attention to detail"
+  },
+  "Writer/Author": {
+    "10th": "Interest in literature",
+    "12th": "Any stream",
+    "UG": "B.A Literature / Journalism",
+    "Skills": "Creative writing, storytelling, editing"
+  },
+  "Translator": {
+    "10th": "Language basics",
+    "12th": "Any stream with language studies",
+    "UG": "B.A Languages / Translation Studies",
+    "Skills": "Fluency in multiple languages, writing"
+  },
+  "Public Relations Officer": {
+    "10th": "Good communication",
+    "12th": "Any stream",
+    "UG": "B.A Mass Communication / Public Relations",
+    "PG": "MBA PR (optional)",
+    "Skills": "Communication, media handling, networking"
+  },
+  "Digital Marketer": {
+    "10th": "Creative & logical skills",
+    "12th": "Any stream",
+    "UG": "BBA / Mass Communication / Marketing",
+    "Skills": "SEO, social media, analytics"
+  },
+  "Advertising Professional": {
+    "10th": "Creativity & writing",
+    "12th": "Any stream",
+    "UG": "B.A Mass Communication / Advertising",
+    "PG": "MBA Marketing (optional)",
+    "Skills": "Copywriting, creativity, media knowledge"
+  },
+  "Event Manager": {
+    "10th": "Organizational skills",
+    "12th": "Any stream",
+    "UG": "BBA / Event Management",
+    "Skills": "Planning, coordination, negotiation"
+  },
+  "Hotel Manager": {
+    "10th": "Hospitality basics",
+    "12th": "Any stream",
+    "UG": "BHM (Bachelor of Hotel Management)",
+    "PG": "MBA Hospitality (optional)",
+    "Skills": "Customer service, leadership, organization"
+  },
+  "Chef": {
+    "10th": "Creativity in cooking",
+    "12th": "Any stream",
+    "UG": "Hotel Management / Culinary Arts",
+    "Skills": "Cooking, presentation, innovation"
+  },
+  "Tour Guide": {
+    "10th": "Geography & History basics",
+    "12th": "Any stream",
+    "UG": "Diploma / B.A Tourism",
+    "Skills": "Communication, cultural knowledge, people skills"
+  },
+  "Travel Agent": {
+    "10th": "Geography basics",
+    "12th": "Any stream",
+    "UG": "BBA Tourism / Diploma in Travel & Tourism",
+    "Skills": "Planning, booking systems, customer service"
+  },
+  "Fashion Designer": {
+    "10th": "Drawing & creativity",
+    "12th": "Any stream",
+    "UG": "B.Des Fashion Design",
+    "PG": "M.Des (optional)",
+    "Skills": "Sketching, textiles, creativity"
+  },
+  "Interior Designer": {
+    "10th": "Drawing & math basics",
+    "12th": "Any stream",
+    "UG": "B.Des Interior Design / B.Arch",
+    "Skills": "Designing, CAD, creativity"
+  },
+  "Architect": {
+    "10th": "Maths & Drawing",
+    "12th": "MPC",
+    "UG": "B.Arch",
+    "PG": "M.Arch",
+    "Skills": "Design, CAD, structural knowledge"
+  },
+  "Urban Planner": {
+    "10th": "Maths & Social studies",
+    "12th": "MPC / Arts",
+    "UG": "B.Plan / B.Arch",
+    "PG": "M.Plan",
+    "Skills": "City planning, CAD, policy analysis"
+  },
+  "Civil Engineer": {
+    "10th": "Maths & Science",
+    "12th": "MPC",
+    "UG": "B.Tech Civil",
+    "PG": "M.Tech Civil",
+    "Skills": "Construction, structures, design"
+  },
+
+
+
+
+  "Mechanical Engineer": {
+    "10th": "Maths & Science basics",
+    "12th": "MPC",
+    "UG": "B.Tech Mechanical Engineering",
+    "PG": "M.Tech Mechanical / Robotics",
+    "Skills": "Machines, CAD, problem-solving"
+  },
+  "Electrical Engineer": {
+    "10th": "Physics & Maths focus",
+    "12th": "MPC",
+    "UG": "B.Tech Electrical Engineering",
+    "PG": "M.Tech Power Systems / Electrical",
+    "Skills": "Circuits, power systems, troubleshooting"
+  },
+  "Electronics Engineer": {
+    "10th": "Maths & Physics",
+    "12th": "MPC",
+    "UG": "B.Tech Electronics & Communication",
+    "PG": "M.Tech VLSI / Embedded Systems",
+    "Skills": "Electronics, circuits, IoT"
+  },
+  "Civil Services Engineer (IES)": {
+    "10th": "Strong academics",
+    "12th": "MPC",
+    "UG": "B.Tech (any branch)",
+    "Exam": "UPSC ESE (Engineering Services Exam)",
+    "Skills": "Technical expertise, problem-solving"
+  },
+  "Aerospace Engineer": {
+    "10th": "Maths & Physics",
+    "12th": "MPC",
+    "UG": "B.Tech Aerospace Engineering",
+    "PG": "M.Tech Aerospace / Aeronautical",
+    "Skills": "Aircraft design, mechanics, innovation"
+  },
+  "Marine Engineer": {
+    "10th": "Science & Physics",
+    "12th": "MPC",
+    "UG": "B.Tech Marine Engineering",
+    "PG": "M.Tech Marine",
+    "Skills": "Ship design, navigation systems, mechanics"
+  },
+  "Chemical Engineer": {
+    "10th": "Chemistry & Maths",
+    "12th": "MPC",
+    "UG": "B.Tech Chemical Engineering",
+    "PG": "M.Tech Chemical",
+    "Skills": "Process design, chemistry, problem-solving"
+  },
+  "Biotechnologist": {
+    "10th": "Biology & Chemistry",
+    "12th": "BiPC",
+    "UG": "B.Sc / B.Tech Biotechnology",
+    "PG": "M.Sc / M.Tech Biotechnology",
+    "Skills": "Genetics, research, lab skills"
+  },
+  "Genetic Engineer": {
+    "10th": "Biology focus",
+    "12th": "BiPC",
+    "UG": "B.Tech Genetic Engineering / Biotechnology",
+    "PG": "M.Tech Genetics",
+    "Skills": "DNA editing, CRISPR, lab research"
+  },
+  "Microbiologist": {
+    "10th": "Biology basics",
+    "12th": "BiPC",
+    "UG": "B.Sc Microbiology",
+    "PG": "M.Sc Microbiology",
+    "Skills": "Lab research, analysis, diagnostics"
+  },
+  "Zoologist": {
+    "10th": "Biology basics",
+    "12th": "BiPC",
+    "UG": "B.Sc Zoology",
+    "PG": "M.Sc Zoology",
+    "Skills": "Wildlife study, ecology, research"
+  },
+  "Botanist": {
+    "10th": "Biology basics",
+    "12th": "BiPC",
+    "UG": "B.Sc Botany",
+    "PG": "M.Sc Botany",
+    "Skills": "Plant biology, ecology, genetics"
+  },
+  "Geologist": {
+    "10th": "Geography & Science",
+    "12th": "MPC",
+    "UG": "B.Sc Geology / Earth Science",
+    "PG": "M.Sc Geology",
+    "Skills": "Minerals, earth study, field research"
+  },
+  "Astronomer": {
+    "10th": "Maths & Physics",
+    "12th": "MPC",
+    "UG": "B.Sc Astronomy / Physics",
+    "PG": "M.Sc Astronomy / Astrophysics, PhD",
+    "Skills": "Space science, telescopes, research"
+  },
+  "Astrophysicist": {
+    "10th": "Maths & Physics focus",
+    "12th": "MPC",
+    "UG": "B.Sc / B.Tech Physics / Astrophysics",
+    "PG": "M.Sc / PhD in Astrophysics",
+    "Skills": "Space physics, cosmology, research"
+  },
+  "Pilot": {
+    "10th": "Maths & Physics",
+    "12th": "MPC",
+    "UG": "Pilot Training (DGCA/FAA approved)",
+    "License": "Commercial Pilot License (CPL)",
+    "Skills": "Navigation, aviation, quick decision-making"
+  },
+  "Air Hostess / Flight Attendant": {
+    "10th": "Communication & fitness",
+    "12th": "Any stream",
+    "UG": "Diploma / Degree in Aviation & Hospitality",
+    "Skills": "Customer service, safety training, grooming"
+  },
+  "Merchant Navy Officer": {
+    "10th": "Maths & Physics",
+    "12th": "MPC",
+    "UG": "B.Sc Nautical Science / Marine Engineering",
+    "Skills": "Navigation, sea survival, engineering"
+  },
+  "Defense Officer (Army/Navy/Airforce)": {
+    "10th": "Discipline & fitness",
+    "12th": "MPC / Any stream",
+    "UG": "NDA / CDS / Technical Entry",
+    "Skills": "Leadership, physical strength, strategy"
+  },
+  "Cricketer": {
+    "10th": "Sports training",
+    "12th": "Any stream",
+    "Training": "Cricket Academy / Sports Authority",
+    "Skills": "Batting, bowling, teamwork"
+  },
+  "Footballer": {
+    "10th": "Sports basics",
+    "12th": "Any stream",
+    "Training": "Football Academy",
+    "Skills": "Stamina, teamwork, strategy"
+  },
+  "Athlete": {
+    "10th": "Physical training",
+    "12th": "Any stream",
+    "Training": "Athletics Academy / Sports School",
+    "Skills": "Fitness, discipline, performance"
+  },
+  "Coach": {
+    "10th": "Sports basics",
+    "12th": "Any stream",
+    "UG": "B.P.Ed (Physical Education)",
+    "PG": "M.P.Ed (optional)",
+    "Skills": "Training, mentoring, leadership"
+  },
+  "Physical Education Teacher": {
+    "10th": "Sports interest",
+    "12th": "Any stream",
+    "UG": "B.P.Ed",
+    "PG": "M.P.Ed",
+    "Skills": "Fitness training, discipline, teamwork"
+  },
+
+
+  "Actor": {
+    "10th": "Interest in drama & arts",
+    "12th": "Any stream",
+    "Training": "Acting school / Theatre",
+    "Skills": "Acting, expression, creativity"
+  },
+  "Singer": {
+    "10th": "Music basics",
+    "12th": "Any stream",
+    "Training": "Music Academy / Vocal Training",
+    "Skills": "Singing, rhythm, stage performance"
+  },
+  "Musician": {
+    "10th": "Music basics",
+    "12th": "Any stream",
+    "Training": "Music School / Instrument Training",
+    "Skills": "Instrument playing, composition, creativity"
+  },
+  "Dancer": {
+    "10th": "Interest in dance",
+    "12th": "Any stream",
+    "Training": "Dance Academy / Performing Arts School",
+    "Skills": "Choreography, rhythm, stamina"
+  },
+  "Painter": {
+    "10th": "Drawing & art basics",
+    "12th": "Any stream",
+    "UG": "BFA (Bachelor of Fine Arts)",
+    "Skills": "Creativity, painting, imagination"
+  },
+  "Photographer": {
+    "10th": "Art & technology basics",
+    "12th": "Any stream",
+    "UG": "Diploma / BFA Photography",
+    "Skills": "Photography, editing, creativity"
+  },
+  "Film Director": {
+    "10th": "Storytelling basics",
+    "12th": "Any stream",
+    "UG": "B.A Film Studies / Mass Communication",
+    "Skills": "Direction, storytelling, leadership"
+  },
+  "Film Producer": {
+    "10th": "Creativity & business sense",
+    "12th": "Any stream",
+    "UG": "Mass Communication / BBA",
+    "Skills": "Production, financing, planning"
+  },
+  "Cinematographer": {
+    "10th": "Visual creativity",
+    "12th": "Any stream",
+    "UG": "Film School / BFA Cinematography",
+    "Skills": "Camera operation, lighting, creativity"
+  },
+  "Animator": {
+    "10th": "Drawing & computers",
+    "12th": "Any stream",
+    "UG": "B.Des Animation / B.Sc Animation",
+    "Skills": "2D/3D animation, creativity, software"
+  },
+  "Graphic Designer": {
+    "10th": "Art & creativity",
+    "12th": "Any stream",
+    "UG": "B.Des Graphic Design",
+    "Skills": "Photoshop, Illustrator, creativity"
+  },
+  "Game Designer": {
+    "10th": "Art & coding basics",
+    "12th": "MPC / Any stream",
+    "UG": "B.Des Game Design / B.Tech Game Development",
+    "Skills": "Game mechanics, design, creativity"
+  },
+  "Web Designer": {
+    "10th": "Computers & creativity",
+    "12th": "Any stream",
+    "UG": "B.Des Web Design / B.Sc Multimedia",
+    "Skills": "HTML, CSS, UI/UX design"
+  },
+  "UI/UX Designer": {
+    "10th": "Computers & creativity",
+    "12th": "Any stream",
+    "UG": "B.Des / B.Sc Multimedia",
+    "Skills": "Wireframing, prototyping, design thinking"
+  },
+  "Journalism Photographer (Photojournalist)": {
+    "10th": "Interest in photography & current affairs",
+    "12th": "Any stream",
+    "UG": "Mass Communication / Photography",
+    "Skills": "Photography, reporting, editing"
+  },
+  "Fashion Model": {
+    "10th": "Fitness & grooming",
+    "12th": "Any stream",
+    "Training": "Modeling School (optional)",
+    "Skills": "Ramp walk, posing, presentation"
+  },
+  "Makeup Artist": {
+    "10th": "Art & creativity",
+    "12th": "Any stream",
+    "Training": "Makeup & Cosmetology School",
+    "Skills": "Makeup, styling, creativity"
+  },
+  "Hairstylist": {
+    "10th": "Creativity & grooming",
+    "12th": "Any stream",
+    "Training": "Cosmetology / Hair Styling Academy",
+    "Skills": "Hair styling, fashion, creativity"
+  },
+  "Jewelry Designer": {
+    "10th": "Art & creativity",
+    "12th": "Any stream",
+    "UG": "B.Des Jewelry Design",
+    "Skills": "Designing, CAD, gemology"
+  },
+  "Archaeologist": {
+    "10th": "History & Geography",
+    "12th": "Arts / MPC",
+    "UG": "B.A / B.Sc Archaeology / History",
+    "PG": "M.A / M.Sc Archaeology",
+    "Skills": "Research, excavation, analysis"
+  },
+  "Historian": {
+    "10th": "History focus",
+    "12th": "Arts / Humanities",
+    "UG": "B.A History",
+    "PG": "M.A History / PhD",
+    "Skills": "Research, writing, analysis"
+  },
+  "Anthropologist": {
+    "10th": "Social science",
+    "12th": "Arts / Humanities",
+    "UG": "B.A Anthropology",
+    "PG": "M.A Anthropology / PhD",
+    "Skills": "Research, fieldwork, analysis"
+  },
+  "Political Scientist": {
+    "10th": "Civics & Social studies",
+    "12th": "Arts / Humanities",
+    "UG": "B.A Political Science",
+    "PG": "M.A Political Science / PhD",
+    "Skills": "Policy analysis, research, governance"
+  },
+  "Philosopher": {
+    "10th": "Critical thinking",
+    "12th": "Arts / Humanities",
+    "UG": "B.A Philosophy",
+    "PG": "M.A Philosophy / PhD",
+    "Skills": "Ethics, logic, reasoning"
+  },
+
+
+
+
+  "Librarian": {
+    "10th": "Reading & organization",
+    "12th": "Any stream",
+    "UG": "B.Lib.Sc (Bachelor of Library Science)",
+    "PG": "M.Lib.Sc (optional)",
+    "Skills": "Cataloging, research, organization"
+  },
+  "Archivist": {
+    "10th": "History & documentation",
+    "12th": "Arts / Humanities",
+    "UG": "B.A History / Archival Studies",
+    "PG": "M.A Archival Studies",
+    "Skills": "Preservation, research, documentation"
+  },
+  "Curator": {
+    "10th": "Arts & History basics",
+    "12th": "Arts / Humanities",
+    "UG": "B.A / BFA / Museum Studies",
+    "PG": "M.A Museology",
+    "Skills": "Collection management, exhibitions, research"
+  },
+  "Conservationist": {
+    "10th": "Biology & Environmental studies",
+    "12th": "BiPC",
+    "UG": "B.Sc Environmental Science / Zoology",
+    "PG": "M.Sc Conservation Biology",
+    "Skills": "Wildlife protection, research, fieldwork"
+  },
+  "Environmental Scientist": {
+    "10th": "Science basics",
+    "12th": "MPC / BiPC",
+    "UG": "B.Sc Environmental Science",
+    "PG": "M.Sc / PhD Environmental Science",
+    "Skills": "Research, analysis, field studies"
+  },
+  "Forester": {
+    "10th": "Biology basics",
+    "12th": "BiPC",
+    "UG": "B.Sc Forestry",
+    "PG": "M.Sc Forestry",
+    "Skills": "Forest management, ecology, wildlife"
+  },
+  "Farmer": {
+    "10th": "Agriculture basics",
+    "12th": "Any stream (prefer Agriculture Science)",
+    "Training": "Diploma / B.Sc Agriculture",
+    "Skills": "Crop management, soil science, machinery"
+  },
+  "Gardener": {
+    "10th": "Basic plant care",
+    "12th": "Any stream",
+    "Training": "Diploma in Horticulture",
+    "Skills": "Plant care, landscaping, maintenance"
+  },
+  "Horticulturist": {
+    "10th": "Biology basics",
+    "12th": "BiPC / Agriculture",
+    "UG": "B.Sc Horticulture",
+    "PG": "M.Sc Horticulture",
+    "Skills": "Plant breeding, garden design, crop science"
+  },
+  "Fisheries Scientist": {
+    "10th": "Biology & Aquatic science",
+    "12th": "BiPC",
+    "UG": "B.F.Sc (Bachelor of Fisheries Science)",
+    "PG": "M.F.Sc",
+    "Skills": "Aquaculture, marine biology, fishing technology"
+  },
+  "Merchant (Trader)": {
+    "10th": "Business basics",
+    "12th": "Commerce",
+    "UG": "B.Com / BBA",
+    "Skills": "Trading, negotiation, management"
+  },
+  "Shopkeeper": {
+    "10th": "Basic business math",
+    "12th": "Any stream",
+    "Training": "Diploma / Family business",
+    "Skills": "Inventory, sales, customer service"
+  },
+  "Tailor": {
+    "10th": "Needlework basics",
+    "12th": "Any stream",
+    "Training": "Diploma / ITI Tailoring",
+    "Skills": "Stitching, design, fabric handling"
+  },
+  "Weaver": {
+    "10th": "Craft basics",
+    "12th": "Any stream",
+    "Training": "ITI Weaving / Handloom Training",
+    "Skills": "Weaving, textiles, craftsmanship"
+  },
+  "Carpenter": {
+    "10th": "Craft & math basics",
+    "12th": "Any stream",
+    "Training": "ITI Carpentry / Apprenticeship",
+    "Skills": "Woodwork, design, measurement"
+  },
+  "Plumber": {
+    "10th": "Mechanical basics",
+    "12th": "Any stream",
+    "Training": "ITI Plumbing",
+    "Skills": "Piping, water systems, repair"
+  },
+  "Electrician": {
+    "10th": "Maths & Physics basics",
+    "12th": "Any stream",
+    "Training": "ITI Electrical / Diploma",
+    "Skills": "Wiring, repair, safety"
+  },
+  "Mechanic": {
+    "10th": "Mechanical interest",
+    "12th": "Any stream",
+    "Training": "ITI Mechanic / Diploma",
+    "Skills": "Repair, machines, troubleshooting"
+  },
+  "Driver": {
+    "10th": "Basic math & road sense",
+    "12th": "Any stream",
+    "Training": "Driving School + License",
+    "Skills": "Driving, safety, traffic rules"
+  },
+  "Pilot (Helicopter/Commercial)": {
+    "10th": "Maths & Physics",
+    "12th": "MPC",
+    "Training": "Pilot Training Institute",
+    "License": "Commercial Pilot License",
+    "Skills": "Navigation, safety, flying"
+  },
+  "Sailor": {
+    "10th": "Maths & Physics basics",
+    "12th": "MPC",
+    "Training": "Merchant Navy Academy",
+    "Skills": "Navigation, sea survival, discipline"
+  },
+  "Soldier": {
+    "10th": "Physical fitness",
+    "12th": "Any stream",
+    "Training": "Army recruitment (technical/non-technical)",
+    "Skills": "Discipline, defense, weapon handling"
+  },
+  "Firefighter": {
+    "10th": "Physical strength",
+    "12th": "Any stream",
+    "Training": "Fire & Safety Diploma",
+    "Skills": "Rescue, safety, bravery"
+  },
+  "Paramedic": {
+    "10th": "Biology basics",
+    "12th": "BiPC",
+    "Training": "Diploma / B.Sc Paramedical Sciences",
+    "Skills": "Emergency care, first aid, quick response"
+
+},
+  "Emergency Management Specialist": {
+    "10th": "Science & social studies basics",
+    "12th": "Any stream",
+    "UG": "B.Sc Disaster Management / Public Administration",
+    "PG": "M.Sc Disaster Management",
+    "Skills": "Crisis planning, rescue, coordination"
+  },
+  "Public Relations Specialist": {
+    "10th": "Language & communication",
+    "12th": "Arts / Commerce",
+    "UG": "B.A Mass Communication / Journalism",
+    "PG": "MBA in PR / Corporate Communication",
+    "Skills": "Networking, media handling, communication"
+  },
+  "Advertising Professional": {
+    "10th": "Creative writing & art",
+    "12th": "Arts / Commerce",
+    "UG": "B.A Advertising / Mass Communication",
+    "PG": "MBA Marketing / PG in Advertising",
+    "Skills": "Creativity, campaign design, persuasion"
+  },
+  "Digital Marketer": {
+    "10th": "Computer basics",
+    "12th": "Any stream",
+    "UG": "BBA Marketing / B.Sc Digital Media",
+    "Training": "Certifications (Google, Meta, SEO, etc.)",
+    "Skills": "SEO, social media, analytics"
+  },
+  "Content Writer": {
+    "10th": "Writing & language",
+    "12th": "Any stream",
+    "UG": "B.A English / Mass Communication",
+    "Skills": "Writing, editing, creativity"
+  },
+  "Blogger": {
+    "10th": "Creative writing",
+    "12th": "Any stream",
+    "UG": "Any degree",
+    "Skills": "Content creation, SEO, consistency"
+  },
+  "YouTuber": {
+    "10th": "Creativity & tech basics",
+    "12th": "Any stream",
+    "UG": "Any degree (optional)",
+    "Skills": "Video editing, communication, creativity"
+  },
+  "Podcaster": {
+    "10th": "Storytelling",
+    "12th": "Any stream",
+    "UG": "Any degree",
+    "Skills": "Audio editing, speaking, research"
+  },
+  "Influencer": {
+    "10th": "Creativity & social skills",
+    "12th": "Any stream",
+    "UG": "Any degree (optional)",
+    "Skills": "Branding, social media, networking"
+  },
+  "Entrepreneur": {
+    "10th": "Problem solving basics",
+    "12th": "Any stream",
+    "UG": "BBA / Any UG",
+    "PG": "MBA (optional)",
+    "Skills": "Leadership, innovation, business strategy"
+  },
+  "Business Analyst": {
+    "10th": "Maths & logic",
+    "12th": "MPC / Commerce",
+    "UG": "BBA / B.Com / B.Tech",
+    "PG": "MBA / PGDM",
+    "Skills": "Data analysis, business strategy, communication"
+  },
+  "Data Scientist": {
+    "10th": "Maths & coding basics",
+    "12th": "MPC",
+    "UG": "B.Tech CSE / B.Sc Data Science",
+    "PG": "M.Sc / M.Tech AI & Data Science",
+    "Skills": "Python, ML, data analytics"
+  },
+  "AI Engineer": {
+    "10th": "Maths & Science",
+    "12th": "MPC",
+    "UG": "B.Tech AI / CSE",
+    "PG": "M.Tech / MS AI",
+    "Skills": "Machine learning, deep learning, AI tools"
+  },
+  "Robotics Engineer": {
+    "10th": "Maths & Physics",
+    "12th": "MPC",
+    "UG": "B.Tech Robotics / Mechatronics",
+    "PG": "M.Tech Robotics",
+    "Skills": "AI, electronics, mechanics"
+  },
+  "Cybersecurity Analyst": {
+    "10th": "Computer basics",
+    "12th": "MPC",
+    "UG": "B.Tech CSE / B.Sc Cybersecurity",
+    "PG": "M.Tech Cybersecurity",
+    "Skills": "Ethical hacking, network security"
+  },
+  "Blockchain Developer": {
+    "10th": "Maths & computers",
+    "12th": "MPC",
+    "UG": "B.Tech IT / B.Sc Computer Science",
+    "Skills": "Blockchain, crypto, smart contracts"
+  },
+  "Game Developer": {
+    "10th": "Creativity & coding",
+    "12th": "MPC",
+    "UG": "B.Tech IT / B.Sc Game Design",
+    "Skills": "Game engines, coding, graphics"
+  },
+  "Animator": {
+    "10th": "Drawing & creativity",
+    "12th": "Arts / Any stream",
+    "UG": "B.A Animation / B.Sc Multimedia",
+    "Skills": "2D/3D animation, design software"
+  },
+  "Graphic Designer": {
+    "10th": "Art & creativity",
+    "12th": "Any stream",
+    "UG": "B.Des Graphic Design / BFA",
+    "Skills": "Design tools, creativity, branding"
+  },
+  "Interior Designer": {
+    "10th": "Drawing & creativity",
+    "12th": "Any stream",
+    "UG": "B.Des Interior Design",
+    "Skills": "Space planning, design software"
+  },
+  "Fashion Designer": {
+    "10th": "Drawing & design basics",
+    "12th": "Any stream",
+    "UG": "B.Des Fashion Design",
+    "Skills": "Fashion trends, textile knowledge, creativity"
+  },
+  "Jewelry Designer": {
+    "10th": "Craft basics",
+    "12th": "Any stream",
+    "UG": "Diploma / B.Des Jewelry Design",
+    "Skills": "Jewelry making, gem knowledge"
+  },
+  "Event Manager": {
+    "10th": "Organizational skills",
+    "12th": "Any stream",
+    "UG": "BBA Event Management",
+    "Skills": "Planning, coordination, communication"
+  },
+  "Tour Guide": {
+    "10th": "History & language basics",
+    "12th": "Any stream",
+    "Training": "Diploma in Tourism / History",
+    "Skills": "Storytelling, communication, hospitality"
+  },
+  "Translator": {
+    "10th": "Language learning",
+    "12th": "Any stream",
+    "UG": "B.A Foreign Languages",
+    "Skills": "Fluency, interpretation, cultural knowledge"
+  },
+  "Sign Language Interpreter": {
+    "10th": "Language & communication",
+    "12th": "Any stream",
+    "Training": "Diploma in Sign Language Interpretation",
+    "Skills": "Sign language, empathy, communication"
+  }
+
+
+
+
+
+
+}
