@@ -9,13 +9,11 @@
     android:id="@+id/main"
     tools:context=".CareerresultActivity">
 
-    <!-- Status Bar -->
     <View
         android:layout_width="match_parent"
         android:layout_height="24dp"
         android:background="@android:color/transparent" />
 
-    <!-- Navigation Header -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="56dp"
@@ -26,7 +24,6 @@
         android:background="@android:color/white"
         android:elevation="2dp">
 
-        <!-- Back Button -->
         <ImageView
             android:id="@+id/back_button"
             android:layout_width="48dp"
@@ -38,199 +35,36 @@
             android:clickable="true"
             android:focusable="true" />
 
-        <!-- Title -->
         <TextView
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:layout_marginStart="16dp"
             android:text="Career Pathway Report"
-            android:textSize="18sp"
+            android:textSize="20sp"
             android:textStyle="bold"
             android:textColor="@android:color/black"
             android:gravity="center" />
-
-        <!-- Share Button -->
-        <ImageView
-            android:id="@+id/share_button"
-            android:layout_width="48dp"
-            android:layout_height="48dp"
-            android:padding="12dp"
-            android:src="@drawable/ic_share"
-            android:contentDescription="Share button"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:clickable="true"
-            android:focusable="true" />
-
     </LinearLayout>
 
-    <!-- Scrollable Content -->
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:padding="16dp">
+        android:fillViewport="true"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp">
 
-        <LinearLayout
-            android:orientation="vertical"
+        <TextView
+            android:id="@+id/tvReport"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content">
-
-            <!-- Student Profile Section -->
-            <LinearLayout
-                android:id="@+id/studentProfileLayout"
-                android:orientation="vertical"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:padding="16dp"
-                android:background="#F7F9FC"
-                android:layout_marginBottom="16dp">
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="STUDENT PROFILE"
-                    android:textSize="14sp"
-                    android:textStyle="bold"
-                    android:textColor="#666" />
-
-                <TextView
-                    android:id="@+id/tvStudentProfile"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Loading..."
-                    android:textSize="14sp"
-                    android:layout_marginTop="8dp" />
-            </LinearLayout>
-
-            <!-- Career Match -->
-            <LinearLayout
-                android:id="@+id/careerMatchLayout"
-                android:orientation="vertical"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:padding="16dp"
-                android:background="#E6F4EA"
-                android:layout_marginBottom="16dp">
-
-                <TextView
-                    android:id="@+id/tvCareerMatch"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Recommended Career Path"
-                    android:textSize="16sp"
-                    android:textStyle="bold"
-                    android:textColor="#1B5E20" />
-
-                <TextView
-                    android:id="@+id/tvCareerMatchPercent"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Match: 98%"
-                    android:textSize="14sp"
-                    android:textColor="#388E3C"
-                    android:layout_marginTop="4dp" />
-            </LinearLayout>
-
-            <!-- Recommended Branches -->
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Recommended B.Tech Branches"
-                android:textSize="16sp"
-                android:textStyle="bold"
-                android:layout_marginBottom="8dp" />
-
-            <LinearLayout
-                android:id="@+id/branchesLayout"
-                android:orientation="vertical"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginBottom="16dp" />
-
-            <!-- Key Entrance Exams -->
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Key Entrance Exams"
-                android:textSize="16sp"
-                android:textStyle="bold"
-                android:layout_marginBottom="8dp" />
-
-            <LinearLayout
-                android:id="@+id/examsLayout"
-                android:orientation="vertical"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginBottom="16dp" />
-
-            <!-- Skills to Develop -->
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Skills to Develop"
-                android:textSize="16sp"
-                android:textStyle="bold"
-                android:layout_marginBottom="8dp" />
-
-            <LinearLayout
-                android:id="@+id/skillsLayout"
-                android:orientation="vertical"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginBottom="16dp" />
-
-            <!-- Next Steps -->
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Next Steps"
-                android:textSize="16sp"
-                android:textStyle="bold"
-                android:layout_marginBottom="8dp" />
-
-            <LinearLayout
-                android:id="@+id/stepsLayout"
-                android:orientation="vertical"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content" />
-
-        </LinearLayout>
-    </ScrollView>
-
-    <!-- Download Button Section -->
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:padding="24dp"
-        android:background="@android:color/white">
-
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnDownloadPdf"
-            android:layout_width="match_parent"
-            android:layout_height="56dp"
-            android:text="Download PDF Report"
+            android:layout_height="wrap_content"
+            android:text="Report will appear here."
             android:textSize="16sp"
-            android:textStyle="bold"
-            android:textColor="@android:color/white"
-            android:backgroundTint="#0066FF"
-            app:cornerRadius="8dp"
-            app:icon="@drawable/ic_download"
-            app:iconTint="@android:color/white"
-            app:iconGravity="textStart"
-            app:iconPadding="8dp"
-            android:elevation="4dp"
-            android:layout_marginTop="16dp" />
-    </LinearLayout>
-
-    <!-- Home Indicator -->
-    <View
-        android:layout_width="134dp"
-        android:layout_height="5dp"
-        android:layout_gravity="center_horizontal"
-        android:layout_marginBottom="8dp"
-        android:background="@android:color/black"
-        android:alpha="0.3" />
+            android:textColor="@android:color/black"
+            android:lineSpacingExtra="2dp" />
+    </ScrollView>
 
 </LinearLayout>

@@ -58,5 +58,31 @@ class CareerguideActivity : AppCompatActivity() {
 
         iconFuturePath.setOnClickListener { startActivity(Intent(this, FuturepathActivity::class.java)) }
         iconComputers.setOnClickListener { startActivity(Intent(this, ComputersActivity::class.java)) }
+
+        // Inside onCreate(), after your existing bottom bar setup
+
+        val iconChat = findViewById<ImageView>(R.id.iconChat)
+        val iconProfile = findViewById<ImageView>(R.id.iconProfile)
+
+// Navigate to AI Chat Activity
+        iconChat.setOnClickListener {
+            val intent = Intent(this, AiActivity2::class.java)
+            startActivity(intent)
+        }
+
+// Navigate to Profile Activity
+        iconProfile.setOnClickListener {
+            val intent = Intent(this, ProfileActivity::class.java)
+            startActivity(intent)
+        }
+
+        val iconCareerSuggestion = findViewById<ImageView>(R.id.iconCareerSuggestion)
+        iconCareerSuggestion.setOnClickListener {
+            val intent = Intent(this, CareerSuggestion1::class.java)
+            startActivity(intent)
+        }
+
+
+
     }
 }

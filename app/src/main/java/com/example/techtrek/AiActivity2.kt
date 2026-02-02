@@ -1,20 +1,23 @@
 package com.example.techtrek
 
+import android.content.Intent
 import android.os.Bundle
+import android.view.WindowManager
 import android.widget.EditText
-import android.widget.ImageView
 import android.widget.ImageButton
+import android.widget.ImageView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import com.android.volley.Request
-import com.android.volley.RequestQueue
-import com.android.volley.toolbox.JsonObjectRequest
-import com.android.volley.toolbox.Volley
-import org.json.JSONObject
+import com.example.techtrek.retrofit.ChatRequest
+import com.example.techtrek.retrofit.ChatResponse
+import com.example.techtrek.retrofit.RetrofitClient
+import retrofit2.Call
+import retrofit2.Callback
+import retrofit2.Response
 
 class AiActivity2 : AppCompatActivity() {
 
@@ -23,14 +26,16 @@ class AiActivity2 : AppCompatActivity() {
     private lateinit var btnSend: ImageButton
     private lateinit var adapter: ChatAdapter
     private val messageList = mutableListOf<Message>()
-    private lateinit var requestQueue: RequestQueue
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(R.layout.activity_ai)
 
-        // Handle system bars
+        // Ensure keyboard pushes layout up
+        window.setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE)
+
+        // Adjust for system bars
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
@@ -45,10 +50,7 @@ class AiActivity2 : AppCompatActivity() {
         chatRecyclerView.layoutManager = LinearLayoutManager(this)
         chatRecyclerView.adapter = adapter
 
-        // Initialize Volley request queue
-        requestQueue = Volley.newRequestQueue(this)
-
-        // Send button click
+        // Send message on button click
         btnSend.setOnClickListener {
             val userMessage = etMessage.text.toString().trim()
             if (userMessage.isNotEmpty()) {
@@ -58,8 +60,9 @@ class AiActivity2 : AppCompatActivity() {
             }
         }
 
-        // Back button
+        // Back button redirects to CareerguideActivity
         findViewById<ImageView>(R.id.backButton).setOnClickListener {
+            startActivity(Intent(this, CareerguideActivity::class.java))
             finish()
         }
     }
@@ -71,36 +74,27 @@ class AiActivity2 : AppCompatActivity() {
     }
 
     private fun sendMessageToBot(userMessage: String) {
-        // ✅ Use your PC LAN IP (10.130.232.71) instead of localhost
-        val url = "http://10.130.232.71/app_db/career_suggestion.php"
-
-        val jsonBody = JSONObject().apply {
-            put("message", userMessage)
-        }
-
-        val request = JsonObjectRequest(
-            Request.Method.POST,
-            url,
-            jsonBody,
-            { response ->
-                if (response.optString("status") == "success") {
-                    val messagesArray = response.optJSONArray("messages")
-                    if (messagesArray != null && messagesArray.length() > 0) {
-                        val botReply = (0 until messagesArray.length())
-                            .joinToString(" ") { messagesArray.getString(it) }
-                        addMessageToChat("Bot", botReply)
+        val request = ChatRequest(userMessage)
+        RetrofitClient.instance.sendMessage(request).enqueue(object : Callback<ChatResponse> {
+            override fun onResponse(call: Call<ChatResponse>, response: Response<ChatResponse>) {
+                if (response.isSuccessful && response.body() != null) {
+                    val chatResponse = response.body()!!
+                    if (chatResponse.status == "success" && chatResponse.messages.isNotEmpty()) {
+                        chatResponse.messages.forEach { msg ->
+                            addMessageToChat("Bot", msg)
+                        }
                     } else {
                         addMessageToChat("Bot", "No response from server.")
                     }
                 } else {
-                    addMessageToChat("Bot", response.optString("message", "Something went wrong."))
+                    addMessageToChat("Bot", "Server error: ${response.code()}")
                 }
-            },
-            { _ ->
-                addMessageToChat("Bot", "Network error, please try again.")
             }
-        )
 
-        requestQueue.add(request)
+            override fun onFailure(call: Call<ChatResponse>, t: Throwable) {
+                addMessageToChat("Bot", "Network error: ${t.localizedMessage}")
+            }
+        })
     }
+
 }

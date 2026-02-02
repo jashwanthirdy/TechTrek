@@ -5,7 +5,7 @@ import retrofit2.converter.gson.GsonConverterFactory
 
 object RetrofitClient {
     // Real device:
-    private const val BASE_URL = "http://10.73.64.71/app_db/"
+    private const val BASE_URL = "http://10.125.115.71/app_db/"
     // Emulator (if using it):
     // private const val BASE_URL = "http://10.0.2.2/app_db/"
 

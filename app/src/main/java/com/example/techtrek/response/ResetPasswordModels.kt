@@ -5,8 +5,14 @@ data class ResetPasswordRequest(
     val password: String
 )
 
-data class ResetPasswordResponse(
-    val status: String,   // "success" or "error"
-    val message: String
+data class User(
+    val id: Int,
+    val name: String,
+    val email: String
 )
 
+data class ResetPasswordResponse(
+    val status: String,   // "success" or "error"
+    val message: String,
+    val user: User?       // ✅ Nullable user object returned from backend
+)

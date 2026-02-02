@@ -6,7 +6,8 @@ import android.text.Editable
 import android.text.TextWatcher
 import android.widget.*
 import androidx.appcompat.app.AppCompatActivity
-import com.android.volley.Response
+import com.android.volley.DefaultRetryPolicy
+import com.android.volley.Request
 import com.android.volley.toolbox.StringRequest
 import com.android.volley.toolbox.Volley
 import com.google.android.material.appbar.MaterialToolbar
@@ -16,7 +17,9 @@ class CareerSuggestion2 : AppCompatActivity() {
     private val TOTAL_QUESTIONS = 13
     private val answeredSet = mutableSetOf<Int>()
 
-    private val serverUrl = "http://10.149.171.71/app_db/career_suggestion.php"
+    // Change to your PC's IP if different (same Wi‑Fi as phone)
+    // Example: "http://192.168.1.50/app_db/career_suggestion.php"
+    private val serverUrl = "http://10.73.64.71/app_db/career_suggestion.php"
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -26,228 +29,215 @@ class CareerSuggestion2 : AppCompatActivity() {
         val toolbar = findViewById<MaterialToolbar>(R.id.toolbar)
         val btnGetRec = findViewById<Button>(R.id.btnGetRecommendations)
 
-        // Restore answers from screen 1
+        toolbar.setNavigationOnClickListener { finish() }
+
         intent.getIntArrayExtra("ANSWERED_IDS")?.forEach { answeredSet.add(it) }
         updateProgress(progressTop)
 
-        toolbar.setNavigationOnClickListener { finish() }
-
-        // Q6 Dream Careers
         val etDreamCareers = findViewById<EditText>(R.id.etDreamCareers)
         etDreamCareers.addTextChangedListener(object : TextWatcher {
             override fun afterTextChanged(s: Editable?) {
-                if (!s.isNullOrEmpty()) markAnswered(6, progressTop)
-                else markUnanswered(6, progressTop)
+                if (!s.isNullOrEmpty()) markAnswered(6, progressTop) else markUnanswered(6, progressTop)
             }
             override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) {}
             override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) {}
         })
 
-        // Q7 Domains of Interest
-        val domains = listOf(
-            R.id.cbTechnology,
-            R.id.cbHealth,
-            R.id.cbEngineering,
-            R.id.cbGovernment,
-            R.id.cbBusiness,
-            R.id.cbUndecided
-        )
+        val domains = listOf(R.id.cbTechnology, R.id.cbHealth, R.id.cbEngineering, R.id.cbGovernment, R.id.cbBusiness, R.id.cbUndecided)
         domains.forEach { id ->
             findViewById<CheckBox>(id).setOnCheckedChangeListener { _, _ ->
-                if (domains.any { findViewById<CheckBox>(it).isChecked })
-                    markAnswered(7, progressTop)
-                else markUnanswered(7, progressTop)
+                if (domains.any { findViewById<CheckBox>(it).isChecked }) markAnswered(7, progressTop) else markUnanswered(7, progressTop)
             }
         }
 
-        // Q8 Study Duration
-        val rgStudyDuration = findViewById<RadioGroup>(R.id.rgStudyDuration)
-        rgStudyDuration.setOnCheckedChangeListener { _, checkedId ->
-            if (checkedId != -1) markAnswered(8, progressTop)
-            else markUnanswered(8, progressTop)
+        findViewById<RadioGroup>(R.id.rgStudyDuration).setOnCheckedChangeListener { _, checkedId ->
+            if (checkedId != -1) markAnswered(8, progressTop) else markUnanswered(8, progressTop)
+        }
+        findViewById<RadioGroup>(R.id.rgCareerApproach).setOnCheckedChangeListener { _, checkedId ->
+            if (checkedId != -1) markAnswered(9, progressTop) else markUnanswered(9, progressTop)
+        }
+        findViewById<RadioGroup>(R.id.rgEntrance).setOnCheckedChangeListener { _, checkedId ->
+            if (checkedId != -1) markAnswered(10, progressTop) else markUnanswered(10, progressTop)
+        }
+        findViewById<RadioGroup>(R.id.rgTechComfort).setOnCheckedChangeListener { _, checkedId ->
+            if (checkedId != -1) markAnswered(11, progressTop) else markUnanswered(11, progressTop)
         }
 
-        // Q9 Career Approach
-        val rgCareerApproach = findViewById<RadioGroup>(R.id.rgCareerApproach)
-        rgCareerApproach.setOnCheckedChangeListener { _, checkedId ->
-            if (checkedId != -1) markAnswered(9, progressTop)
-            else markUnanswered(9, progressTop)
-        }
-
-        // Q10 Entrance Exams
-        val rgEntrance = findViewById<RadioGroup>(R.id.rgEntrance)
-        rgEntrance.setOnCheckedChangeListener { _, checkedId ->
-            if (checkedId != -1) markAnswered(10, progressTop)
-            else markUnanswered(10, progressTop)
-        }
-
-        // Q11 Tech Comfort
-        val rgTechComfort = findViewById<RadioGroup>(R.id.rgTechComfort)
-        rgTechComfort.setOnCheckedChangeListener { _, checkedId ->
-            if (checkedId != -1) markAnswered(11, progressTop)
-            else markUnanswered(11, progressTop)
-        }
-
-        // Q12 Preferred Learning Methods
-        val learningMethods = listOf(
-            R.id.cbWatchingVideos,
-            R.id.cbReadingNotes,
-            R.id.cbProjects,
-            R.id.cbGuidance
-        )
+        val learningMethods = listOf(R.id.cbWatchingVideos, R.id.cbReadingNotes, R.id.cbProjects, R.id.cbGuidance)
         learningMethods.forEach { id ->
             findViewById<CheckBox>(id).setOnCheckedChangeListener { _, _ ->
-                if (learningMethods.any { findViewById<CheckBox>(it).isChecked })
-                    markAnswered(12, progressTop)
-                else markUnanswered(12, progressTop)
+                if (learningMethods.any { findViewById<CheckBox>(it).isChecked }) markAnswered(12, progressTop) else markUnanswered(12, progressTop)
             }
         }
 
-        // Q13 Future Insights
-        val insights = listOf(
-            R.id.cbHighestPaying,
-            R.id.cbInDemandSkills,
-            R.id.cbInternships,
-            R.id.cbGovtVsPrivate
-        )
+        val insights = listOf(R.id.cbHighestPaying, R.id.cbInDemandSkills, R.id.cbInternships, R.id.cbGovtVsPrivate)
         insights.forEach { id ->
             findViewById<CheckBox>(id).setOnCheckedChangeListener { _, _ ->
-                if (insights.any { findViewById<CheckBox>(it).isChecked })
-                    markAnswered(13, progressTop)
-                else markUnanswered(13, progressTop)
+                if (insights.any { findViewById<CheckBox>(it).isChecked }) markAnswered(13, progressTop) else markUnanswered(13, progressTop)
             }
         }
 
-        // ✅ Submit button
-        btnGetRec.setOnClickListener {
-            if (answeredSet.size < TOTAL_QUESTIONS) {
-                Toast.makeText(this, "Please answer all the questions", Toast.LENGTH_SHORT).show()
-            } else {
-                sendDataToServer(
-                    etDreamCareers,
-                    rgStudyDuration,
-                    rgCareerApproach,
-                    rgEntrance,
-                    rgTechComfort,
-                    domains,
-                    learningMethods,
-                    insights
-                )
-            }
-        }
+        btnGetRec.setOnClickListener { sendCareerData() }
     }
 
-    // ✅ Helper for Domains of Interest
-    private fun getSelectedDomains(): String {
-        val mapping = mapOf(
-            R.id.cbTechnology to "Technology",
-            R.id.cbHealth to "Health",
-            R.id.cbEngineering to "Engineering",
-            R.id.cbGovernment to "Government",
-            R.id.cbBusiness to "Business",
-            R.id.cbUndecided to "Undecided"
-        )
-
-        return mapping.filter { (id, _) -> findViewById<CheckBox>(id).isChecked }
-            .values.joinToString(",")
+    private fun markAnswered(qNum: Int, progressTop: ProgressBar) {
+        answeredSet.add(qNum)
+        updateProgress(progressTop)
     }
 
-    // ✅ Helper for Preferred Learning
-    private fun getSelectedPrelearn(): String {
-        val mapping = mapOf(
-            R.id.cbWatchingVideos to "Watching Videos",
-            R.id.cbReadingNotes to "Reading Notes",
-            R.id.cbProjects to "Hands-on Projects",
-            R.id.cbGuidance to "One-on-one Guidance"
-        )
-
-        return mapping.filter { (id, _) -> findViewById<CheckBox>(id).isChecked }
-            .values.joinToString(",")
+    private fun markUnanswered(qNum: Int, progressTop: ProgressBar) {
+        answeredSet.remove(qNum)
+        updateProgress(progressTop)
     }
 
-    private fun sendDataToServer(
-        etDreamCareers: EditText,
-        rgStudyDuration: RadioGroup,
-        rgCareerApproach: RadioGroup,
-        rgEntrance: RadioGroup,
-        rgTechComfort: RadioGroup,
-        domains: List<Int>,
-        learningMethods: List<Int>,
-        insights: List<Int>
-    ) {
-        val queue = Volley.newRequestQueue(this)
+    private fun updateProgress(progressBar: ProgressBar) {
+        val progress = (answeredSet.size.toFloat() / TOTAL_QUESTIONS) * 100
+        progressBar.progress = progress.toInt()
+    }
 
+    private fun sendCareerData() {
         val stringRequest = object : StringRequest(
-            Method.POST, serverUrl,
-            Response.Listener { response ->
-                Toast.makeText(this, "✅ Saved: $response", Toast.LENGTH_LONG).show()
-                startActivity(Intent(this, CareerresultActivity::class.java))
+            Request.Method.POST, serverUrl,
+            { response ->
+                try {
+                    val obj = org.json.JSONObject(response)
+                    if (obj.optBoolean("ok")) {
+                        val report = obj.optString("report", "")
+                        val intent = Intent(this, CareerresultActivity::class.java)
+                        intent.putExtra("career_report", report)
+                        intent.putExtra("career_response", response)
+                        startActivity(intent)
+                    } else {
+                        val err = obj.optString("ai_error", obj.optString("error", "Save failed"))
+                        Toast.makeText(this, err, Toast.LENGTH_LONG).show()
+                    }
+                } catch (e: Exception) {
+                    Toast.makeText(this, "Bad response: ${e.message}", Toast.LENGTH_LONG).show()
+                }
             },
-            Response.ErrorListener { error ->
-                Toast.makeText(this, "❌ Error: ${error.message}", Toast.LENGTH_LONG).show()
+            { error ->
+                val net = error.networkResponse
+                val msg = buildString {
+                    append("Network error")
+                    if (net != null) {
+                        append(" (${net.statusCode}) ")
+                        try {
+                            val body = String(net.data ?: ByteArray(0))
+                            append(body.take(300))
+                        } catch (_: Exception) {}
+                    } else {
+                        append(": ").append(error.toString())
+                    }
+                }
+                Toast.makeText(this, msg, Toast.LENGTH_LONG).show()
             }
         ) {
             override fun getParams(): MutableMap<String, String> {
                 val params = HashMap<String, String>()
 
-                // Screen 1 values
-                params["cal"] = intent.getStringExtra("cal") ?: ""
-                params["prelang"] = intent.getStringExtra("prelang") ?: ""
-                params["subpre"] = intent.getStringExtra("subpre") ?: ""
-                params["difficultSubjects"] = intent.getStringExtra("difficultSubjects") ?: ""
-                params["workpre"] = intent.getStringExtra("workpre") ?: ""
+                // Screen 1 answers from Intent
+                val cal = intent.getStringExtra("cal") ?: ""
+                val prelang = intent.getStringExtra("prelang") ?: ""
+                val subpre = intent.getStringExtra("subpre") ?: ""
+                val difficultSubjects = intent.getStringExtra("difficultSubjects") ?: ""
+                val workpre = intent.getStringExtra("workpre") ?: ""
 
-                // Screen 2 values
-                params["Dream"] = etDreamCareers.text.toString()
+                // Q6 Dream
+                val dreamCareers = findViewById<EditText>(R.id.etDreamCareers).text.toString().trim()
 
-                // ✅ Updated lines
-                params["doi"] = getSelectedDomains()
-                params["prelearn"] = getSelectedPrelearn()
+                // Q7 Domains
+                val domainsCsv = listOf(
+                    "Technology" to R.id.cbTechnology,
+                    "Health" to R.id.cbHealth,
+                    "Engineering" to R.id.cbEngineering,
+                    "Government" to R.id.cbGovernment,
+                    "Business" to R.id.cbBusiness,
+                    "Undecided" to R.id.cbUndecided
+                ).filter { findViewById<CheckBox>(it.second).isChecked }
+                    .joinToString(",") { it.first }
 
-                // ✅ Study Duration (matches DB enum)
-                val selectedStudy = rgStudyDuration.checkedRadioButtonId
-                params["studydur"] = if (selectedStudy != -1)
-                    findViewById<RadioButton>(selectedStudy).text.toString().trim()
-                else ""
+                // Q8 Study Duration (normalize to DB enum)
+                val rgStudyDuration = findViewById<RadioGroup>(R.id.rgStudyDuration)
+                val studyRaw = rgStudyDuration.findViewById<RadioButton>(
+                    rgStudyDuration.checkedRadioButtonId
+                )?.text?.toString() ?: ""
+                val studydur = when (studyRaw) {
+                    "2 years (Intermediate / Short Courses)" -> studyRaw
+                    "3 years (Polytechnic, ITI)" -> "3 years (Polytechnic,ITI)"
+                    "4+ years (Professional Degrees)" -> studyRaw
+                    else -> ""
+                }
 
-                val selectedCareer = rgCareerApproach.checkedRadioButtonId
-                params["pcr"] = if (selectedCareer != -1)
-                    findViewById<RadioButton>(selectedCareer).text.toString().trim()
-                else ""
+                // Q9 Career Approach
+                val rgCareerApproach = findViewById<RadioGroup>(R.id.rgCareerApproach)
+                val pcr = rgCareerApproach.findViewById<RadioButton>(
+                    rgCareerApproach.checkedRadioButtonId
+                )?.text?.toString() ?: ""
 
-                val selectedEntrance = rgEntrance.checkedRadioButtonId
-                params["otee"] = if (selectedEntrance != -1)
-                    findViewById<RadioButton>(selectedEntrance).text.toString().lowercase()
-                else ""
+                // Q10 Entrance (lowercase yes/no/maybe)
+                val rgEntrance = findViewById<RadioGroup>(R.id.rgEntrance)
+                val oteeRaw = rgEntrance.findViewById<RadioButton>(
+                    rgEntrance.checkedRadioButtonId
+                )?.text?.toString()?.lowercase() ?: ""
+                val otee = when (oteeRaw) {
+                    "yes", "no", "maybe" -> oteeRaw
+                    else -> ""
+                }
 
-                val selectedTech = rgTechComfort.checkedRadioButtonId
-                params["techcomfrot"] = if (selectedTech != -1)
-                    findViewById<RadioButton>(selectedTech).text.toString().trim()
-                else ""
+                // Q11 Tech Comfort (column is 'techcomfrot')
+                val rgTechComfort = findViewById<RadioGroup>(R.id.rgTechComfort)
+                val techcomfrot = rgTechComfort.findViewById<RadioButton>(
+                    rgTechComfort.checkedRadioButtonId
+                )?.text?.toString() ?: ""
 
-                // ✅ Future Insights
-                params["futureinsights"] = insights.filter { findViewById<CheckBox>(it).isChecked }
-                    .joinToString(",") { findViewById<CheckBox>(it).text.toString().trim() }
+                // Q12 Preferred Learning (normalize to DB set)
+                val prelearnCsv = listOf(
+                    "Watching Videos" to R.id.cbWatchingVideos,
+                    "Reading Notes" to R.id.cbReadingNotes,
+                    "Hands-on projects" to R.id.cbProjects,
+                    "One-on-one Guidance" to R.id.cbGuidance
+                ).filter { findViewById<CheckBox>(it.second).isChecked }
+                    .joinToString(",") { it.first }
+
+                // Q13 Future Insights
+                val insightsCsv = listOf(
+                    "Highest paying jobs after B.Tech" to R.id.cbHighestPaying,
+                    "In-demand skills in each stream" to R.id.cbInDemandSkills,
+                    "Internships during college" to R.id.cbInternships,
+                    "Govt vs Private sector comparisons" to R.id.cbGovtVsPrivate
+                ).filter { findViewById<CheckBox>(it.second).isChecked }
+                    .joinToString(",") { it.first }
+
+                // Optional: email to resolve user_id server-side
+                val email = getSharedPreferences("UserSession", MODE_PRIVATE)
+                    .getString("email", "") ?: ""
+                params["email"] = email
+
+                // Exact keys PHP expects
+                params["cal"] = cal
+                params["prelang"] = prelang
+                params["subpre"] = subpre
+                params["difficultSubjects"] = difficultSubjects
+                params["workpre"] = workpre
+                params["Dream"] = dreamCareers
+                params["doi"] = domainsCsv
+                params["studydur"] = studydur
+                params["pcr"] = pcr
+                params["otee"] = otee
+                params["techcomfrot"] = techcomfrot
+                params["prelearn"] = prelearnCsv
+                params["futureinsights"] = insightsCsv
 
                 return params
             }
+        }.apply {
+            retryPolicy = DefaultRetryPolicy(
+                20000, // 20s
+                0,
+                1f
+            )
         }
 
-        queue.add(stringRequest)
-    }
-
-    private fun markAnswered(id: Int, bar: ProgressBar) {
-        answeredSet.add(id)
-        updateProgress(bar)
-    }
-
-    private fun markUnanswered(id: Int, bar: ProgressBar) {
-        answeredSet.remove(id)
-        updateProgress(bar)
-    }
-
-    private fun updateProgress(bar: ProgressBar) {
-        val percent = ((answeredSet.size.toFloat() / TOTAL_QUESTIONS) * 100).toInt()
-        bar.progress = percent
+        Volley.newRequestQueue(this).add(stringRequest)
     }
 }

@@ -33,6 +33,7 @@
         <activity
             android:name=".SubscriptionActivity"
             android:exported="false" />
+
         <activity
             android:name=".SettingsActivity"
             android:exported="false" />
@@ -60,7 +61,7 @@
         <activity
             android:name=".AiActivity2"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize|stateHidden" />
+             />
         <activity
             android:name=".activity_assessmentresult"
             android:exported="false" />
