@@ -19,7 +19,7 @@ class CareerSuggestion2 : AppCompatActivity() {
 
     // Change to your PC's IP if different (same Wi‑Fi as phone)
     // Example: "http://192.168.1.50/app_db/career_suggestion.php"
-    private val serverUrl = "http://10.73.64.71/app_db/career_suggestion.php"
+    private val serverUrl = "http://10.125.11/5.71/app_db/career_suggestion.php"
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
